@@ -1,0 +1,955 @@
+id,season,city,date,team1,team2,toss_winner,toss_decision,result,dl_applied,winner,win_by_runs,win_by_wickets,player_of_match,venue,umpire1,umpire2
+1,2008,Mumbai,2008-04-22,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Chennai Super Kings,0,2,,Brabourne Stadium,Umpire A,Umpire B
+2,2008,Hyderabad,2008-04-17,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,normal,0,Delhi Capitals,0,4,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+3,2008,Delhi,2008-04-26,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,40,0,,Feroz Shah Kotla,Umpire A,Umpire B
+4,2008,Kolkata,2008-04-25,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,4,,Eden Gardens,Umpire A,Umpire B
+5,2008,Chennai,2008-04-20,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,normal,0,Rajasthan Royals,0,6,,MA Chidambaram Stadium,Umpire A,Umpire B
+6,2008,Mumbai,2008-04-03,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,53,0,,Wankhede Stadium,Umpire A,Umpire B
+7,2008,Navi Mumbai,2008-04-22,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,10,0,,DY Patil Stadium,Umpire A,Umpire B
+8,2008,Bangalore,2008-04-09,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,53,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+9,2008,Jaipur,2008-04-23,Punjab Kings,Rajasthan Royals,Punjab Kings,field,normal,0,Punjab Kings,0,5,,Sawai Mansingh Stadium,Umpire A,Umpire B
+10,2008,Navi Mumbai,2008-04-09,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,normal,0,Delhi Capitals,0,7,,DY Patil Stadium,Umpire A,Umpire B
+11,2008,Jaipur,2008-04-13,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,45,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+12,2008,Delhi,2008-04-29,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,55,0,,Feroz Shah Kotla,Umpire A,Umpire B
+13,2008,Bangalore,2008-04-09,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,normal,0,Punjab Kings,73,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+14,2008,Hyderabad,2008-04-17,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,22,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+15,2008,Mumbai,2008-04-20,Punjab Kings,Mumbai Indians,Punjab Kings,bat,normal,0,Punjab Kings,59,0,,Wankhede Stadium,Umpire A,Umpire B
+16,2008,Hyderabad,2008-04-22,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Chennai Super Kings,6,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+17,2008,Lucknow,2008-04-06,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,7,,Ekana Cricket Stadium,Umpire A,Umpire B
+18,2008,Mumbai,2008-04-28,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,18,0,,Brabourne Stadium,Umpire A,Umpire B
+19,2008,Navi Mumbai,2008-04-18,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,normal,0,Sunrisers Hyderabad,0,3,,DY Patil Stadium,Umpire A,Umpire B
+20,2008,Jaipur,2008-04-29,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,normal,0,Mumbai Indians,0,6,,Sawai Mansingh Stadium,Umpire A,Umpire B
+21,2008,Mumbai,2008-04-27,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,normal,0,Chennai Super Kings,0,8,,Wankhede Stadium,Umpire A,Umpire B
+22,2008,Lucknow,2008-04-06,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,normal,0,Chennai Super Kings,75,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+23,2008,Ahmedabad,2008-04-23,Delhi Capitals,Punjab Kings,Punjab Kings,bat,normal,0,Punjab Kings,30,0,,Narendra Modi Stadium,Umpire A,Umpire B
+24,2008,Navi Mumbai,2008-04-04,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Delhi Capitals,62,0,,DY Patil Stadium,Umpire A,Umpire B
+25,2008,Chennai,2008-04-19,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,34,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+26,2008,Chennai,2008-04-28,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,normal,0,Mumbai Indians,0,1,,MA Chidambaram Stadium,Umpire A,Umpire B
+27,2008,Lucknow,2008-04-18,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,normal,0,Mumbai Indians,32,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+28,2008,Ahmedabad,2008-04-07,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,57,0,,Narendra Modi Stadium,Umpire A,Umpire B
+29,2008,Navi Mumbai,2008-04-28,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Chennai Super Kings,64,0,,DY Patil Stadium,Umpire A,Umpire B
+30,2008,Navi Mumbai,2008-04-26,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,normal,0,Mumbai Indians,48,0,,DY Patil Stadium,Umpire A,Umpire B
+31,2008,Delhi,2008-04-09,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,3,,Feroz Shah Kotla,Umpire A,Umpire B
+32,2008,Chennai,2008-04-27,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Punjab Kings,0,9,,MA Chidambaram Stadium,Umpire A,Umpire B
+33,2008,Delhi,2008-04-28,Mumbai Indians,Punjab Kings,Mumbai Indians,field,normal,0,Punjab Kings,32,0,,Feroz Shah Kotla,Umpire A,Umpire B
+34,2008,Kolkata,2008-04-30,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,38,0,,Eden Gardens,Umpire A,Umpire B
+35,2008,Hyderabad,2008-04-02,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Punjab Kings,0,4,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+36,2008,Jaipur,2008-04-30,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,normal,0,Mumbai Indians,69,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+37,2008,Lucknow,2008-04-22,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,normal,0,Mumbai Indians,0,2,,Ekana Cricket Stadium,Umpire A,Umpire B
+38,2008,Chennai,2008-04-22,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,58,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+39,2008,Delhi,2008-04-22,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Rajasthan Royals,0,3,,Feroz Shah Kotla,Umpire A,Umpire B
+40,2008,Jaipur,2008-04-04,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,normal,0,Delhi Capitals,77,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+41,2008,Delhi,2008-04-29,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,13,0,,Feroz Shah Kotla,Umpire A,Umpire B
+42,2008,Bangalore,2008-04-20,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,normal,0,Royal Challengers Bangalore,43,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+43,2008,Lucknow,2008-04-09,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,22,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+44,2008,Mumbai,2008-04-23,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,4,,Brabourne Stadium,Umpire A,Umpire B
+45,2008,Navi Mumbai,2008-04-03,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,1,,DY Patil Stadium,Umpire A,Umpire B
+46,2008,Bangalore,2008-04-21,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,normal,0,Punjab Kings,0,3,,Chinnaswamy Stadium,Umpire A,Umpire B
+47,2008,Mumbai,2008-04-03,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Delhi Capitals,19,0,,Brabourne Stadium,Umpire A,Umpire B
+48,2008,Mumbai,2008-04-10,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,normal,0,Royal Challengers Bangalore,0,1,,Wankhede Stadium,Umpire A,Umpire B
+49,2008,Mumbai,2008-04-12,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,18,0,,Wankhede Stadium,Umpire A,Umpire B
+50,2008,Mumbai,2008-04-29,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,27,0,,Brabourne Stadium,Umpire A,Umpire B
+51,2008,Kolkata,2008-04-09,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,normal,0,Sunrisers Hyderabad,36,0,,Eden Gardens,Umpire A,Umpire B
+52,2008,Mumbai,2008-04-08,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,normal,0,Sunrisers Hyderabad,65,0,,Brabourne Stadium,Umpire A,Umpire B
+53,2008,Chandigarh,2008-04-08,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Kolkata Knight Riders,34,0,,PCA Stadium Mohali,Umpire A,Umpire B
+54,2008,Delhi,2008-04-25,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,2,,Feroz Shah Kotla,Umpire A,Umpire B
+55,2008,Navi Mumbai,2008-04-29,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Delhi Capitals,19,0,,DY Patil Stadium,Umpire A,Umpire B
+56,2008,Ahmedabad,2008-04-12,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Delhi Capitals,0,7,,Narendra Modi Stadium,Umpire A,Umpire B
+57,2008,Ahmedabad,2008-04-09,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,normal,0,Kolkata Knight Riders,29,0,,Narendra Modi Stadium,Umpire A,Umpire B
+58,2008,Hyderabad,2008-04-22,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,normal,0,Rajasthan Royals,0,2,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+59,2009,Jaipur,2009-04-11,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,normal,0,Delhi Capitals,57,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+60,2009,Bangalore,2009-04-22,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,53,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+61,2009,Ahmedabad,2009-04-10,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,1,,Narendra Modi Stadium,Umpire A,Umpire B
+62,2009,Hyderabad,2009-04-17,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Delhi Capitals,32,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+63,2009,Mumbai,2009-04-03,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,normal,0,Sunrisers Hyderabad,0,6,,Brabourne Stadium,Umpire A,Umpire B
+64,2009,Bangalore,2009-04-08,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,normal,0,Rajasthan Royals,0,1,,Chinnaswamy Stadium,Umpire A,Umpire B
+65,2009,Chennai,2009-04-07,Punjab Kings,Delhi Capitals,Delhi Capitals,field,normal,0,Punjab Kings,78,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+66,2009,Hyderabad,2009-04-29,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,5,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+67,2009,Hyderabad,2009-04-15,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,normal,0,Chennai Super Kings,71,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+68,2009,Delhi,2009-04-22,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,normal,0,Mumbai Indians,0,8,,Feroz Shah Kotla,Umpire A,Umpire B
+69,2009,Chandigarh,2009-04-15,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Rajasthan Royals,65,0,,PCA Stadium Mohali,Umpire A,Umpire B
+70,2009,Delhi,2009-04-15,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Delhi Capitals,40,0,,Feroz Shah Kotla,Umpire A,Umpire B
+71,2009,Bangalore,2009-04-03,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,9,,Chinnaswamy Stadium,Umpire A,Umpire B
+72,2009,Delhi,2009-04-14,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,13,0,,Feroz Shah Kotla,Umpire A,Umpire B
+73,2009,Lucknow,2009-04-13,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,7,,Ekana Cricket Stadium,Umpire A,Umpire B
+74,2009,Ahmedabad,2009-04-10,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,6,,Narendra Modi Stadium,Umpire A,Umpire B
+75,2009,Hyderabad,2009-04-16,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,7,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+76,2009,Jaipur,2009-04-20,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,21,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+77,2009,Ahmedabad,2009-04-28,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,normal,0,Mumbai Indians,22,0,,Narendra Modi Stadium,Umpire A,Umpire B
+78,2009,Mumbai,2009-04-11,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,8,,Wankhede Stadium,Umpire A,Umpire B
+79,2009,Hyderabad,2009-04-16,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,2,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+80,2009,Lucknow,2009-04-25,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,normal,0,Mumbai Indians,0,2,,Ekana Cricket Stadium,Umpire A,Umpire B
+81,2009,Mumbai,2009-04-08,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,normal,0,Mumbai Indians,24,0,,Wankhede Stadium,Umpire A,Umpire B
+82,2009,Navi Mumbai,2009-04-25,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,37,0,,DY Patil Stadium,Umpire A,Umpire B
+83,2009,Ahmedabad,2009-04-19,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,normal,0,Rajasthan Royals,18,0,,Narendra Modi Stadium,Umpire A,Umpire B
+84,2009,Ahmedabad,2009-04-03,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Mumbai Indians,30,0,,Narendra Modi Stadium,Umpire A,Umpire B
+85,2009,Mumbai,2009-04-26,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,77,0,,Brabourne Stadium,Umpire A,Umpire B
+86,2009,Lucknow,2009-04-01,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,6,,Ekana Cricket Stadium,Umpire A,Umpire B
+87,2009,Chandigarh,2009-04-23,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,normal,0,Punjab Kings,63,0,,PCA Stadium Mohali,Umpire A,Umpire B
+88,2009,Kolkata,2009-04-11,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,5,,Eden Gardens,Umpire A,Umpire B
+89,2009,Chennai,2009-04-19,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,8,,MA Chidambaram Stadium,Umpire A,Umpire B
+90,2009,Mumbai,2009-04-12,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,4,,Wankhede Stadium,Umpire A,Umpire B
+91,2009,Bangalore,2009-04-03,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,29,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+92,2009,Hyderabad,2009-04-15,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,67,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+93,2009,Bangalore,2009-04-22,Mumbai Indians,Punjab Kings,Mumbai Indians,field,normal,0,Punjab Kings,44,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+94,2009,Lucknow,2009-04-11,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Rajasthan Royals,75,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+95,2009,Chandigarh,2009-04-24,Rajasthan Royals,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,2,,PCA Stadium Mohali,Umpire A,Umpire B
+96,2009,Chennai,2009-04-09,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,normal,0,Royal Challengers Bangalore,0,8,,MA Chidambaram Stadium,Umpire A,Umpire B
+97,2009,Delhi,2009-04-01,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,normal,0,Delhi Capitals,0,5,,Feroz Shah Kotla,Umpire A,Umpire B
+98,2009,Mumbai,2009-04-21,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,normal,0,Punjab Kings,21,0,,Wankhede Stadium,Umpire A,Umpire B
+99,2009,Mumbai,2009-04-06,Punjab Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,6,,Wankhede Stadium,Umpire A,Umpire B
+100,2009,Chandigarh,2009-04-19,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,normal,0,Mumbai Indians,14,0,,PCA Stadium Mohali,Umpire A,Umpire B
+101,2009,Kolkata,2009-04-18,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,20,0,,Eden Gardens,Umpire A,Umpire B
+102,2009,Ahmedabad,2009-04-10,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,8,,Narendra Modi Stadium,Umpire A,Umpire B
+103,2009,Ahmedabad,2009-04-21,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,31,0,,Narendra Modi Stadium,Umpire A,Umpire B
+104,2009,Navi Mumbai,2009-04-03,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,normal,0,Royal Challengers Bangalore,0,9,,DY Patil Stadium,Umpire A,Umpire B
+105,2009,Hyderabad,2009-04-10,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,4,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+106,2009,Chandigarh,2009-04-22,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,normal,0,Delhi Capitals,80,0,,PCA Stadium Mohali,Umpire A,Umpire B
+107,2009,Chennai,2009-04-03,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,23,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+108,2009,Bangalore,2009-04-23,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,5,,Chinnaswamy Stadium,Umpire A,Umpire B
+109,2009,Lucknow,2009-04-29,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,1,,Ekana Cricket Stadium,Umpire A,Umpire B
+110,2009,Jaipur,2009-04-25,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Sunrisers Hyderabad,0,1,,Sawai Mansingh Stadium,Umpire A,Umpire B
+111,2009,Mumbai,2009-04-30,Delhi Capitals,Punjab Kings,Delhi Capitals,field,normal,0,Delhi Capitals,0,8,,Wankhede Stadium,Umpire A,Umpire B
+112,2009,Ahmedabad,2009-04-12,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Delhi Capitals,65,0,,Narendra Modi Stadium,Umpire A,Umpire B
+113,2009,Jaipur,2009-04-10,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,normal,0,Royal Challengers Bangalore,0,8,,Sawai Mansingh Stadium,Umpire A,Umpire B
+114,2009,Lucknow,2009-04-11,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,5,,Ekana Cricket Stadium,Umpire A,Umpire B
+115,2009,Hyderabad,2009-04-17,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Sunrisers Hyderabad,29,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+116,2009,Chandigarh,2009-04-05,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,normal,0,Rajasthan Royals,0,9,,PCA Stadium Mohali,Umpire A,Umpire B
+117,2010,Mumbai,2010-04-23,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Delhi Capitals,0,4,,Brabourne Stadium,Umpire A,Umpire B
+118,2010,Lucknow,2010-04-15,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,2,,Ekana Cricket Stadium,Umpire A,Umpire B
+119,2010,Kolkata,2010-04-14,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,5,,Eden Gardens,Umpire A,Umpire B
+120,2010,Delhi,2010-04-24,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Punjab Kings,0,9,,Feroz Shah Kotla,Umpire A,Umpire B
+121,2010,Chennai,2010-04-09,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,9,,MA Chidambaram Stadium,Umpire A,Umpire B
+122,2010,Mumbai,2010-04-18,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Mumbai Indians,62,0,,Brabourne Stadium,Umpire A,Umpire B
+123,2010,Jaipur,2010-04-23,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Punjab Kings,29,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+124,2010,Hyderabad,2010-04-23,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,8,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+125,2010,Navi Mumbai,2010-04-17,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,normal,0,Kolkata Knight Riders,21,0,,DY Patil Stadium,Umpire A,Umpire B
+126,2010,Chennai,2010-04-01,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,63,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+127,2010,Navi Mumbai,2010-04-11,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,38,0,,DY Patil Stadium,Umpire A,Umpire B
+128,2010,Chennai,2010-04-28,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,normal,0,Sunrisers Hyderabad,67,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+129,2010,Chennai,2010-04-14,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,normal,0,Delhi Capitals,16,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+130,2010,Navi Mumbai,2010-04-29,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,5,,DY Patil Stadium,Umpire A,Umpire B
+131,2010,Jaipur,2010-04-05,Mumbai Indians,Punjab Kings,Mumbai Indians,field,normal,0,Mumbai Indians,0,7,,Sawai Mansingh Stadium,Umpire A,Umpire B
+132,2010,Hyderabad,2010-04-20,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,normal,0,Delhi Capitals,0,7,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+133,2010,Ahmedabad,2010-04-15,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,normal,0,Punjab Kings,0,5,,Narendra Modi Stadium,Umpire A,Umpire B
+134,2010,Mumbai,2010-04-03,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,normal,0,Delhi Capitals,25,0,,Wankhede Stadium,Umpire A,Umpire B
+135,2010,Ahmedabad,2010-04-28,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Punjab Kings,63,0,,Narendra Modi Stadium,Umpire A,Umpire B
+136,2010,Hyderabad,2010-04-19,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Delhi Capitals,0,6,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+137,2010,Bangalore,2010-04-30,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,normal,0,Delhi Capitals,0,1,,Chinnaswamy Stadium,Umpire A,Umpire B
+138,2010,Bangalore,2010-04-20,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,normal,0,Punjab Kings,0,4,,Chinnaswamy Stadium,Umpire A,Umpire B
+139,2010,Mumbai,2010-04-10,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,normal,0,Delhi Capitals,10,0,,Brabourne Stadium,Umpire A,Umpire B
+140,2010,Ahmedabad,2010-04-11,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Punjab Kings,0,5,,Narendra Modi Stadium,Umpire A,Umpire B
+141,2010,Delhi,2010-04-27,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,normal,0,Chennai Super Kings,39,0,,Feroz Shah Kotla,Umpire A,Umpire B
+142,2010,Chandigarh,2010-04-03,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,normal,0,Royal Challengers Bangalore,64,0,,PCA Stadium Mohali,Umpire A,Umpire B
+143,2010,Delhi,2010-04-01,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,7,,Feroz Shah Kotla,Umpire A,Umpire B
+144,2010,Chennai,2010-04-19,Delhi Capitals,Punjab Kings,Punjab Kings,field,normal,0,Delhi Capitals,38,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+145,2010,Navi Mumbai,2010-04-01,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,normal,0,Punjab Kings,65,0,,DY Patil Stadium,Umpire A,Umpire B
+146,2010,Delhi,2010-04-21,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,normal,0,Delhi Capitals,43,0,,Feroz Shah Kotla,Umpire A,Umpire B
+147,2010,Kolkata,2010-04-04,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,normal,0,Mumbai Indians,0,8,,Eden Gardens,Umpire A,Umpire B
+148,2010,Lucknow,2010-04-14,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,normal,0,Punjab Kings,74,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+149,2010,Navi Mumbai,2010-04-02,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,normal,0,Kolkata Knight Riders,40,0,,DY Patil Stadium,Umpire A,Umpire B
+150,2010,Chandigarh,2010-04-22,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,17,0,,PCA Stadium Mohali,Umpire A,Umpire B
+151,2010,Navi Mumbai,2010-04-04,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,normal,0,Rajasthan Royals,0,4,,DY Patil Stadium,Umpire A,Umpire B
+152,2010,Navi Mumbai,2010-04-08,Punjab Kings,Mumbai Indians,Punjab Kings,bat,normal,0,Mumbai Indians,0,6,,DY Patil Stadium,Umpire A,Umpire B
+153,2010,Ahmedabad,2010-04-07,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,75,0,,Narendra Modi Stadium,Umpire A,Umpire B
+154,2010,Delhi,2010-04-09,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,5,0,,Feroz Shah Kotla,Umpire A,Umpire B
+155,2010,Lucknow,2010-04-05,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Royal Challengers Bangalore,0,1,,Ekana Cricket Stadium,Umpire A,Umpire B
+156,2010,Delhi,2010-04-05,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Mumbai Indians,0,1,,Feroz Shah Kotla,Umpire A,Umpire B
+157,2010,Chennai,2010-04-17,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,normal,0,Delhi Capitals,51,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+158,2010,Lucknow,2010-04-10,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,normal,0,Chennai Super Kings,71,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+159,2010,Mumbai,2010-04-22,Punjab Kings,Rajasthan Royals,Punjab Kings,field,normal,0,Rajasthan Royals,59,0,,Wankhede Stadium,Umpire A,Umpire B
+160,2010,Mumbai,2010-04-20,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,46,0,,Brabourne Stadium,Umpire A,Umpire B
+161,2010,Kolkata,2010-04-10,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,9,,Eden Gardens,Umpire A,Umpire B
+162,2010,Ahmedabad,2010-04-28,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,19,0,,Narendra Modi Stadium,Umpire A,Umpire B
+163,2010,Chandigarh,2010-04-13,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,8,,PCA Stadium Mohali,Umpire A,Umpire B
+164,2010,Chennai,2010-04-12,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,5,,MA Chidambaram Stadium,Umpire A,Umpire B
+165,2010,Chandigarh,2010-04-14,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,16,0,,PCA Stadium Mohali,Umpire A,Umpire B
+166,2010,Mumbai,2010-04-18,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,80,0,,Brabourne Stadium,Umpire A,Umpire B
+167,2010,Chennai,2010-04-28,Rajasthan Royals,Punjab Kings,Punjab Kings,field,normal,0,Rajasthan Royals,59,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+168,2010,Ahmedabad,2010-04-07,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,9,,Narendra Modi Stadium,Umpire A,Umpire B
+169,2010,Chandigarh,2010-04-12,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,normal,0,Rajasthan Royals,0,9,,PCA Stadium Mohali,Umpire A,Umpire B
+170,2010,Bangalore,2010-04-01,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Sunrisers Hyderabad,76,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+171,2010,Kolkata,2010-04-01,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,normal,0,Delhi Capitals,49,0,,Eden Gardens,Umpire A,Umpire B
+172,2010,Kolkata,2010-04-03,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Royal Challengers Bangalore,0,1,,Eden Gardens,Umpire A,Umpire B
+173,2010,Hyderabad,2010-04-24,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,5,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+174,2010,Ahmedabad,2010-04-22,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,normal,0,Sunrisers Hyderabad,0,1,,Narendra Modi Stadium,Umpire A,Umpire B
+175,2011,Chandigarh,2011-04-09,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Chennai Super Kings,58,0,,PCA Stadium Mohali,Umpire A,Umpire B
+176,2011,Lucknow,2011-04-22,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,normal,0,Sunrisers Hyderabad,41,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+177,2011,Navi Mumbai,2011-04-01,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Punjab Kings,0,1,,DY Patil Stadium,Umpire A,Umpire B
+178,2011,Delhi,2011-04-01,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,2,,Feroz Shah Kotla,Umpire A,Umpire B
+179,2011,Hyderabad,2011-04-17,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,normal,0,Rajasthan Royals,0,4,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+180,2011,Hyderabad,2011-04-28,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,2,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+181,2011,Hyderabad,2011-04-01,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,7,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+182,2011,Ahmedabad,2011-04-08,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,2,,Narendra Modi Stadium,Umpire A,Umpire B
+183,2011,Hyderabad,2011-04-08,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,normal,0,Delhi Capitals,48,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+184,2011,Kolkata,2011-04-29,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,normal,0,Sunrisers Hyderabad,0,4,,Eden Gardens,Umpire A,Umpire B
+185,2011,Mumbai,2011-04-07,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,normal,0,Royal Challengers Bangalore,0,5,,Brabourne Stadium,Umpire A,Umpire B
+186,2011,Kolkata,2011-04-15,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,68,0,,Eden Gardens,Umpire A,Umpire B
+187,2011,Ahmedabad,2011-04-16,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,2,,Narendra Modi Stadium,Umpire A,Umpire B
+188,2011,Bangalore,2011-04-10,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Punjab Kings,0,2,,Chinnaswamy Stadium,Umpire A,Umpire B
+189,2011,Mumbai,2011-04-21,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,normal,0,Kolkata Knight Riders,14,0,,Wankhede Stadium,Umpire A,Umpire B
+190,2011,Ahmedabad,2011-04-15,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,normal,0,Chennai Super Kings,10,0,,Narendra Modi Stadium,Umpire A,Umpire B
+191,2011,Ahmedabad,2011-04-04,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,62,0,,Narendra Modi Stadium,Umpire A,Umpire B
+192,2011,Chennai,2011-04-15,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,normal,0,Punjab Kings,0,8,,MA Chidambaram Stadium,Umpire A,Umpire B
+193,2011,Jaipur,2011-04-22,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,normal,0,Royal Challengers Bangalore,48,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+194,2011,Navi Mumbai,2011-04-22,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Mumbai Indians,0,9,,DY Patil Stadium,Umpire A,Umpire B
+195,2011,Bangalore,2011-04-30,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,3,,Chinnaswamy Stadium,Umpire A,Umpire B
+196,2011,Navi Mumbai,2011-04-10,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,15,0,,DY Patil Stadium,Umpire A,Umpire B
+197,2011,Jaipur,2011-04-17,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,59,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+198,2011,Jaipur,2011-04-25,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,48,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+199,2011,Delhi,2011-04-17,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,normal,0,Chennai Super Kings,0,2,,Feroz Shah Kotla,Umpire A,Umpire B
+200,2011,Jaipur,2011-04-27,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,normal,0,Mumbai Indians,0,3,,Sawai Mansingh Stadium,Umpire A,Umpire B
+201,2011,Chandigarh,2011-04-15,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,4,,PCA Stadium Mohali,Umpire A,Umpire B
+202,2011,Mumbai,2011-04-26,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,44,0,,Brabourne Stadium,Umpire A,Umpire B
+203,2011,Delhi,2011-04-25,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Punjab Kings,41,0,,Feroz Shah Kotla,Umpire A,Umpire B
+204,2011,Lucknow,2011-04-28,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,22,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+205,2011,Navi Mumbai,2011-04-23,Delhi Capitals,Mumbai Indians,Mumbai Indians,field,normal,0,Delhi Capitals,18,0,,DY Patil Stadium,Umpire A,Umpire B
+206,2011,Chennai,2011-04-05,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,normal,0,Royal Challengers Bangalore,70,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+207,2011,Delhi,2011-04-02,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,normal,0,Sunrisers Hyderabad,58,0,,Feroz Shah Kotla,Umpire A,Umpire B
+208,2011,Jaipur,2011-04-08,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,normal,0,Delhi Capitals,52,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+209,2011,Chennai,2011-04-30,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Mumbai Indians,0,5,,MA Chidambaram Stadium,Umpire A,Umpire B
+210,2011,Kolkata,2011-04-01,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Punjab Kings,15,0,,Eden Gardens,Umpire A,Umpire B
+211,2011,Kolkata,2011-04-10,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,35,0,,Eden Gardens,Umpire A,Umpire B
+212,2011,Delhi,2011-04-20,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,8,,Feroz Shah Kotla,Umpire A,Umpire B
+213,2011,Lucknow,2011-04-20,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,normal,0,Rajasthan Royals,0,1,,Ekana Cricket Stadium,Umpire A,Umpire B
+214,2011,Ahmedabad,2011-04-17,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,15,0,,Narendra Modi Stadium,Umpire A,Umpire B
+215,2011,Lucknow,2011-04-21,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,normal,0,Mumbai Indians,10,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+216,2011,Bangalore,2011-04-08,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,normal,0,Royal Challengers Bangalore,49,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+217,2011,Ahmedabad,2011-04-11,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Chennai Super Kings,0,9,,Narendra Modi Stadium,Umpire A,Umpire B
+218,2011,Navi Mumbai,2011-04-03,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Royal Challengers Bangalore,22,0,,DY Patil Stadium,Umpire A,Umpire B
+219,2011,Bangalore,2011-04-11,Punjab Kings,Mumbai Indians,Punjab Kings,bat,normal,0,Punjab Kings,10,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+220,2011,Hyderabad,2011-04-10,Delhi Capitals,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,4,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+221,2011,Mumbai,2011-04-14,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,6,,Wankhede Stadium,Umpire A,Umpire B
+222,2011,Chandigarh,2011-04-23,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,normal,0,Sunrisers Hyderabad,68,0,,PCA Stadium Mohali,Umpire A,Umpire B
+223,2011,Lucknow,2011-04-14,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,15,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+224,2011,Bangalore,2011-04-10,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,normal,0,Royal Challengers Bangalore,0,5,,Chinnaswamy Stadium,Umpire A,Umpire B
+225,2011,Mumbai,2011-04-15,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,49,0,,Brabourne Stadium,Umpire A,Umpire B
+226,2011,Jaipur,2011-04-03,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,normal,0,Mumbai Indians,12,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+227,2011,Lucknow,2011-04-02,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,normal,0,Royal Challengers Bangalore,0,8,,Ekana Cricket Stadium,Umpire A,Umpire B
+228,2011,Delhi,2011-04-20,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,1,,Feroz Shah Kotla,Umpire A,Umpire B
+229,2011,Chandigarh,2011-04-19,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,normal,0,Royal Challengers Bangalore,14,0,,PCA Stadium Mohali,Umpire A,Umpire B
+230,2011,Jaipur,2011-04-04,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,normal,0,Royal Challengers Bangalore,36,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+231,2011,Kolkata,2011-04-09,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,normal,0,Mumbai Indians,20,0,,Eden Gardens,Umpire A,Umpire B
+232,2011,Chandigarh,2011-04-07,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,normal,0,Rajasthan Royals,67,0,,PCA Stadium Mohali,Umpire A,Umpire B
+233,2011,Chennai,2011-04-03,Chennai Super Kings,Punjab Kings,Punjab Kings,bat,normal,0,Punjab Kings,61,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+234,2011,Jaipur,2011-04-23,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,normal,0,Punjab Kings,25,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+235,2012,Jaipur,2012-04-08,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,22,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+236,2012,Jaipur,2012-04-05,Punjab Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Punjab Kings,75,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+237,2012,Bangalore,2012-04-27,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Chennai Super Kings,57,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+238,2012,Jaipur,2012-04-12,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,normal,0,Punjab Kings,71,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+239,2012,Lucknow,2012-04-27,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,12,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+240,2012,Kolkata,2012-04-12,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Chennai Super Kings,0,4,,Eden Gardens,Umpire A,Umpire B
+241,2012,Chennai,2012-04-09,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,75,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+242,2012,Bangalore,2012-04-05,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,79,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+243,2012,Ahmedabad,2012-04-03,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,8,0,,Narendra Modi Stadium,Umpire A,Umpire B
+244,2012,Ahmedabad,2012-04-20,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,58,0,,Narendra Modi Stadium,Umpire A,Umpire B
+245,2012,Navi Mumbai,2012-04-10,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Mumbai Indians,56,0,,DY Patil Stadium,Umpire A,Umpire B
+246,2012,Mumbai,2012-04-15,Punjab Kings,Mumbai Indians,Punjab Kings,bat,normal,0,Punjab Kings,66,0,,Brabourne Stadium,Umpire A,Umpire B
+247,2012,Ahmedabad,2012-04-24,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,normal,0,Royal Challengers Bangalore,45,0,,Narendra Modi Stadium,Umpire A,Umpire B
+248,2012,Kolkata,2012-04-04,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Rajasthan Royals,0,8,,Eden Gardens,Umpire A,Umpire B
+249,2012,Delhi,2012-04-28,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,normal,0,Kolkata Knight Riders,0,7,,Feroz Shah Kotla,Umpire A,Umpire B
+250,2012,Kolkata,2012-04-16,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,3,,Eden Gardens,Umpire A,Umpire B
+251,2012,Bangalore,2012-04-17,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Punjab Kings,0,7,,Chinnaswamy Stadium,Umpire A,Umpire B
+252,2012,Delhi,2012-04-20,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Punjab Kings,0,8,,Feroz Shah Kotla,Umpire A,Umpire B
+253,2012,Lucknow,2012-04-24,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,bat,normal,0,Punjab Kings,38,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+254,2012,Hyderabad,2012-04-18,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,77,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+255,2012,Lucknow,2012-04-25,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Kolkata Knight Riders,0,8,,Ekana Cricket Stadium,Umpire A,Umpire B
+256,2012,Ahmedabad,2012-04-12,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,normal,0,Delhi Capitals,55,0,,Narendra Modi Stadium,Umpire A,Umpire B
+257,2012,Jaipur,2012-04-17,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,56,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+258,2012,Mumbai,2012-04-15,Mumbai Indians,Punjab Kings,Mumbai Indians,field,normal,0,Punjab Kings,71,0,,Wankhede Stadium,Umpire A,Umpire B
+259,2012,Lucknow,2012-04-06,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,normal,0,Delhi Capitals,45,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+260,2012,Mumbai,2012-04-18,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,normal,0,Sunrisers Hyderabad,70,0,,Brabourne Stadium,Umpire A,Umpire B
+261,2012,Ahmedabad,2012-04-11,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Punjab Kings,52,0,,Narendra Modi Stadium,Umpire A,Umpire B
+262,2012,Ahmedabad,2012-04-21,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,38,0,,Narendra Modi Stadium,Umpire A,Umpire B
+263,2012,Mumbai,2012-04-05,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Kolkata Knight Riders,0,7,,Wankhede Stadium,Umpire A,Umpire B
+264,2012,Ahmedabad,2012-04-14,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,normal,0,Mumbai Indians,0,6,,Narendra Modi Stadium,Umpire A,Umpire B
+265,2012,Mumbai,2012-04-28,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,normal,0,Kolkata Knight Riders,65,0,,Brabourne Stadium,Umpire A,Umpire B
+266,2012,Kolkata,2012-04-17,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,normal,0,Rajasthan Royals,66,0,,Eden Gardens,Umpire A,Umpire B
+267,2012,Kolkata,2012-04-20,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,5,,Eden Gardens,Umpire A,Umpire B
+268,2012,Delhi,2012-04-25,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,5,,Feroz Shah Kotla,Umpire A,Umpire B
+269,2012,Delhi,2012-04-30,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,normal,0,Delhi Capitals,76,0,,Feroz Shah Kotla,Umpire A,Umpire B
+270,2012,Chennai,2012-04-10,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Delhi Capitals,23,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+271,2012,Mumbai,2012-04-24,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,normal,0,Royal Challengers Bangalore,37,0,,Brabourne Stadium,Umpire A,Umpire B
+272,2012,Delhi,2012-04-08,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,4,,Feroz Shah Kotla,Umpire A,Umpire B
+273,2012,Lucknow,2012-04-11,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,normal,0,Rajasthan Royals,0,7,,Ekana Cricket Stadium,Umpire A,Umpire B
+274,2012,Navi Mumbai,2012-04-14,Punjab Kings,Mumbai Indians,Punjab Kings,bat,normal,0,Punjab Kings,25,0,,DY Patil Stadium,Umpire A,Umpire B
+275,2012,Navi Mumbai,2012-04-30,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,normal,0,Punjab Kings,0,1,,DY Patil Stadium,Umpire A,Umpire B
+276,2012,Ahmedabad,2012-04-14,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,normal,0,Chennai Super Kings,27,0,,Narendra Modi Stadium,Umpire A,Umpire B
+277,2012,Hyderabad,2012-04-29,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,42,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+278,2012,Bangalore,2012-04-17,Mumbai Indians,Punjab Kings,Mumbai Indians,field,normal,0,Mumbai Indians,0,9,,Chinnaswamy Stadium,Umpire A,Umpire B
+279,2012,Lucknow,2012-04-11,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,2,,Ekana Cricket Stadium,Umpire A,Umpire B
+280,2012,Chandigarh,2012-04-26,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Royal Challengers Bangalore,0,6,,PCA Stadium Mohali,Umpire A,Umpire B
+281,2012,Navi Mumbai,2012-04-27,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,normal,0,Delhi Capitals,56,0,,DY Patil Stadium,Umpire A,Umpire B
+282,2012,Jaipur,2012-04-05,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,normal,0,Delhi Capitals,28,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+283,2012,Delhi,2012-04-25,Punjab Kings,Royal Challengers Bangalore,Punjab Kings,field,normal,0,Punjab Kings,0,8,,Feroz Shah Kotla,Umpire A,Umpire B
+284,2012,Bangalore,2012-04-02,Delhi Capitals,Royal Challengers Bangalore,Delhi Capitals,field,normal,0,Royal Challengers Bangalore,35,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+285,2012,Bangalore,2012-04-23,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,normal,0,Kolkata Knight Riders,44,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+286,2012,Bangalore,2012-04-16,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Chennai Super Kings,0,3,,Chinnaswamy Stadium,Umpire A,Umpire B
+287,2012,Mumbai,2012-04-25,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Royal Challengers Bangalore,65,0,,Brabourne Stadium,Umpire A,Umpire B
+288,2012,Delhi,2012-04-03,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,normal,0,Sunrisers Hyderabad,51,0,,Feroz Shah Kotla,Umpire A,Umpire B
+289,2012,Lucknow,2012-04-15,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,normal,0,Mumbai Indians,0,9,,Ekana Cricket Stadium,Umpire A,Umpire B
+290,2012,Delhi,2012-04-26,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,62,0,,Feroz Shah Kotla,Umpire A,Umpire B
+291,2012,Kolkata,2012-04-15,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Mumbai Indians,76,0,,Eden Gardens,Umpire A,Umpire B
+292,2012,Mumbai,2012-04-19,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,normal,0,Delhi Capitals,32,0,,Wankhede Stadium,Umpire A,Umpire B
+293,2012,Hyderabad,2012-04-30,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,12,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+294,2012,Mumbai,2012-04-25,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,3,,Wankhede Stadium,Umpire A,Umpire B
+295,2013,Hyderabad,2013-04-05,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,9,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+296,2013,Kolkata,2013-04-27,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,33,0,,Eden Gardens,Umpire A,Umpire B
+297,2013,Mumbai,2013-04-14,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Mumbai Indians,74,0,,Wankhede Stadium,Umpire A,Umpire B
+298,2013,Delhi,2013-04-07,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,5,,Feroz Shah Kotla,Umpire A,Umpire B
+299,2013,Navi Mumbai,2013-04-04,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Chennai Super Kings,0,2,,DY Patil Stadium,Umpire A,Umpire B
+300,2013,Ahmedabad,2013-04-15,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,normal,0,Mumbai Indians,56,0,,Narendra Modi Stadium,Umpire A,Umpire B
+301,2013,Delhi,2013-04-08,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,42,0,,Feroz Shah Kotla,Umpire A,Umpire B
+302,2013,Ahmedabad,2013-04-22,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,normal,0,Rajasthan Royals,0,3,,Narendra Modi Stadium,Umpire A,Umpire B
+303,2013,Bangalore,2013-04-29,Kolkata Knight Riders,Punjab Kings,Punjab Kings,bat,normal,0,Punjab Kings,80,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+304,2013,Navi Mumbai,2013-04-21,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,6,,DY Patil Stadium,Umpire A,Umpire B
+305,2013,Lucknow,2013-04-13,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,normal,0,Sunrisers Hyderabad,43,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+306,2013,Lucknow,2013-04-28,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,43,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+307,2013,Chandigarh,2013-04-17,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,normal,0,Sunrisers Hyderabad,76,0,,PCA Stadium Mohali,Umpire A,Umpire B
+308,2013,Delhi,2013-04-30,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Royal Challengers Bangalore,0,2,,Feroz Shah Kotla,Umpire A,Umpire B
+309,2013,Jaipur,2013-04-22,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,normal,0,Sunrisers Hyderabad,0,7,,Sawai Mansingh Stadium,Umpire A,Umpire B
+310,2013,Chennai,2013-04-10,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,normal,0,Mumbai Indians,47,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+311,2013,Delhi,2013-04-13,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,normal,0,Chennai Super Kings,31,0,,Feroz Shah Kotla,Umpire A,Umpire B
+312,2013,Jaipur,2013-04-10,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,normal,0,Kolkata Knight Riders,50,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+313,2013,Lucknow,2013-04-25,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,8,,Ekana Cricket Stadium,Umpire A,Umpire B
+314,2013,Jaipur,2013-04-24,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,4,,Sawai Mansingh Stadium,Umpire A,Umpire B
+315,2013,Bangalore,2013-04-08,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,6,,Chinnaswamy Stadium,Umpire A,Umpire B
+316,2013,Delhi,2013-04-24,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,8,,Feroz Shah Kotla,Umpire A,Umpire B
+317,2013,Kolkata,2013-04-16,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Punjab Kings,0,9,,Eden Gardens,Umpire A,Umpire B
+318,2013,Navi Mumbai,2013-04-27,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,14,0,,DY Patil Stadium,Umpire A,Umpire B
+319,2013,Mumbai,2013-04-03,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,34,0,,Wankhede Stadium,Umpire A,Umpire B
+320,2013,Delhi,2013-04-22,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,8,,Feroz Shah Kotla,Umpire A,Umpire B
+321,2013,Mumbai,2013-04-18,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Punjab Kings,0,5,,Wankhede Stadium,Umpire A,Umpire B
+322,2013,Lucknow,2013-04-17,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,normal,0,Delhi Capitals,0,2,,Ekana Cricket Stadium,Umpire A,Umpire B
+323,2013,Delhi,2013-04-03,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,7,,Feroz Shah Kotla,Umpire A,Umpire B
+324,2013,Chandigarh,2013-04-21,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,normal,0,Kolkata Knight Riders,0,2,,PCA Stadium Mohali,Umpire A,Umpire B
+325,2013,Hyderabad,2013-04-21,Mumbai Indians,Punjab Kings,Punjab Kings,field,normal,0,Mumbai Indians,12,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+326,2013,Kolkata,2013-04-19,Mumbai Indians,Rajasthan Royals,Mumbai Indians,field,normal,0,Rajasthan Royals,47,0,,Eden Gardens,Umpire A,Umpire B
+327,2013,Mumbai,2013-04-16,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,normal,0,Chennai Super Kings,77,0,,Wankhede Stadium,Umpire A,Umpire B
+328,2013,Chennai,2013-04-01,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,normal,0,Delhi Capitals,0,6,,MA Chidambaram Stadium,Umpire A,Umpire B
+329,2013,Kolkata,2013-04-19,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,normal,0,Kolkata Knight Riders,0,4,,Eden Gardens,Umpire A,Umpire B
+330,2013,Lucknow,2013-04-26,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,normal,0,Sunrisers Hyderabad,22,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+331,2013,Mumbai,2013-04-27,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Chennai Super Kings,0,4,,Brabourne Stadium,Umpire A,Umpire B
+332,2013,Ahmedabad,2013-04-26,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,5,,Narendra Modi Stadium,Umpire A,Umpire B
+333,2013,Delhi,2013-04-22,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Punjab Kings,79,0,,Feroz Shah Kotla,Umpire A,Umpire B
+334,2013,Ahmedabad,2013-04-09,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,15,0,,Narendra Modi Stadium,Umpire A,Umpire B
+335,2013,Mumbai,2013-04-03,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,2,,Brabourne Stadium,Umpire A,Umpire B
+336,2013,Chandigarh,2013-04-06,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,2,,PCA Stadium Mohali,Umpire A,Umpire B
+337,2013,Lucknow,2013-04-18,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Sunrisers Hyderabad,0,6,,Ekana Cricket Stadium,Umpire A,Umpire B
+338,2013,Ahmedabad,2013-04-13,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,7,,Narendra Modi Stadium,Umpire A,Umpire B
+339,2013,Lucknow,2013-04-05,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,normal,0,Chennai Super Kings,26,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+340,2013,Bangalore,2013-04-09,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Delhi Capitals,0,7,,Chinnaswamy Stadium,Umpire A,Umpire B
+341,2013,Chandigarh,2013-04-24,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,4,,PCA Stadium Mohali,Umpire A,Umpire B
+342,2013,Ahmedabad,2013-04-01,Punjab Kings,Delhi Capitals,Punjab Kings,field,normal,0,Punjab Kings,0,5,,Narendra Modi Stadium,Umpire A,Umpire B
+343,2013,Ahmedabad,2013-04-27,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,7,,Narendra Modi Stadium,Umpire A,Umpire B
+344,2013,Jaipur,2013-04-11,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,7,,Sawai Mansingh Stadium,Umpire A,Umpire B
+345,2013,Mumbai,2013-04-27,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Delhi Capitals,0,5,,Brabourne Stadium,Umpire A,Umpire B
+346,2013,Chennai,2013-04-01,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,75,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+347,2013,Delhi,2013-04-27,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Punjab Kings,13,0,,Feroz Shah Kotla,Umpire A,Umpire B
+348,2013,Chandigarh,2013-04-23,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,3,,PCA Stadium Mohali,Umpire A,Umpire B
+349,2013,Hyderabad,2013-04-19,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,normal,0,Punjab Kings,66,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+350,2013,Lucknow,2013-04-23,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,51,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+351,2013,Delhi,2013-04-19,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,10,0,,Feroz Shah Kotla,Umpire A,Umpire B
+352,2013,Jaipur,2013-04-08,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,normal,0,Sunrisers Hyderabad,0,5,,Sawai Mansingh Stadium,Umpire A,Umpire B
+353,2013,Jaipur,2013-04-23,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,normal,0,Kolkata Knight Riders,80,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+354,2013,Mumbai,2013-04-04,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,normal,0,Royal Challengers Bangalore,0,2,,Wankhede Stadium,Umpire A,Umpire B
+355,2014,Bangalore,2014-04-16,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,normal,0,Royal Challengers Bangalore,71,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+356,2014,Chennai,2014-04-02,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,5,,MA Chidambaram Stadium,Umpire A,Umpire B
+357,2014,Jaipur,2014-04-17,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,normal,0,Chennai Super Kings,36,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+358,2014,Kolkata,2014-04-26,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,normal,0,Royal Challengers Bangalore,34,0,,Eden Gardens,Umpire A,Umpire B
+359,2014,Kolkata,2014-04-15,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,4,,Eden Gardens,Umpire A,Umpire B
+360,2014,Mumbai,2014-04-19,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,normal,0,Kolkata Knight Riders,0,2,,Wankhede Stadium,Umpire A,Umpire B
+361,2014,Lucknow,2014-04-04,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,8,,Ekana Cricket Stadium,Umpire A,Umpire B
+362,2014,Chandigarh,2014-04-04,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,normal,0,Delhi Capitals,80,0,,PCA Stadium Mohali,Umpire A,Umpire B
+363,2014,Chandigarh,2014-04-03,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,normal,0,Royal Challengers Bangalore,80,0,,PCA Stadium Mohali,Umpire A,Umpire B
+364,2014,Chennai,2014-04-23,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,6,,MA Chidambaram Stadium,Umpire A,Umpire B
+365,2014,Hyderabad,2014-04-06,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,59,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+366,2014,Lucknow,2014-04-06,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,normal,0,Punjab Kings,22,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+367,2014,Chandigarh,2014-04-05,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,normal,0,Sunrisers Hyderabad,67,0,,PCA Stadium Mohali,Umpire A,Umpire B
+368,2014,Hyderabad,2014-04-23,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Kolkata Knight Riders,58,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+369,2014,Kolkata,2014-04-10,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,normal,0,Punjab Kings,33,0,,Eden Gardens,Umpire A,Umpire B
+370,2014,Delhi,2014-04-24,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,77,0,,Feroz Shah Kotla,Umpire A,Umpire B
+371,2014,Lucknow,2014-04-27,Punjab Kings,Delhi Capitals,Punjab Kings,bat,normal,0,Delhi Capitals,0,9,,Ekana Cricket Stadium,Umpire A,Umpire B
+372,2014,Mumbai,2014-04-24,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,18,0,,Wankhede Stadium,Umpire A,Umpire B
+373,2014,Mumbai,2014-04-15,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,2,,Wankhede Stadium,Umpire A,Umpire B
+374,2014,Delhi,2014-04-06,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Sunrisers Hyderabad,59,0,,Feroz Shah Kotla,Umpire A,Umpire B
+375,2014,Delhi,2014-04-09,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,73,0,,Feroz Shah Kotla,Umpire A,Umpire B
+376,2014,Mumbai,2014-04-29,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,normal,0,Royal Challengers Bangalore,70,0,,Brabourne Stadium,Umpire A,Umpire B
+377,2014,Hyderabad,2014-04-23,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,normal,0,Punjab Kings,21,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+378,2014,Kolkata,2014-04-16,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,55,0,,Eden Gardens,Umpire A,Umpire B
+379,2014,Navi Mumbai,2014-04-21,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,2,,DY Patil Stadium,Umpire A,Umpire B
+380,2014,Lucknow,2014-04-11,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Chennai Super Kings,67,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+381,2014,Mumbai,2014-04-28,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,field,normal,0,Sunrisers Hyderabad,50,0,,Brabourne Stadium,Umpire A,Umpire B
+382,2014,Lucknow,2014-04-16,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,32,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+383,2014,Bangalore,2014-04-26,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,67,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+384,2014,Mumbai,2014-04-01,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,normal,0,Rajasthan Royals,63,0,,Wankhede Stadium,Umpire A,Umpire B
+385,2014,Kolkata,2014-04-07,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,7,,Eden Gardens,Umpire A,Umpire B
+386,2014,Bangalore,2014-04-09,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,6,,Chinnaswamy Stadium,Umpire A,Umpire B
+387,2014,Navi Mumbai,2014-04-24,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,normal,0,Royal Challengers Bangalore,0,5,,DY Patil Stadium,Umpire A,Umpire B
+388,2014,Navi Mumbai,2014-04-03,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,normal,0,Punjab Kings,0,8,,DY Patil Stadium,Umpire A,Umpire B
+389,2014,Delhi,2014-04-27,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,normal,0,Royal Challengers Bangalore,0,6,,Feroz Shah Kotla,Umpire A,Umpire B
+390,2014,Hyderabad,2014-04-03,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,7,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+391,2014,Jaipur,2014-04-21,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,3,,Sawai Mansingh Stadium,Umpire A,Umpire B
+392,2014,Lucknow,2014-04-21,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,32,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+393,2014,Ahmedabad,2014-04-05,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Royal Challengers Bangalore,0,2,,Narendra Modi Stadium,Umpire A,Umpire B
+394,2014,Mumbai,2014-04-26,Chennai Super Kings,Delhi Capitals,Delhi Capitals,field,normal,0,Chennai Super Kings,45,0,,Brabourne Stadium,Umpire A,Umpire B
+395,2014,Bangalore,2014-04-25,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,41,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+396,2014,Navi Mumbai,2014-04-07,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,70,0,,DY Patil Stadium,Umpire A,Umpire B
+397,2014,Navi Mumbai,2014-04-08,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,19,0,,DY Patil Stadium,Umpire A,Umpire B
+398,2014,Ahmedabad,2014-04-05,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,normal,0,Punjab Kings,45,0,,Narendra Modi Stadium,Umpire A,Umpire B
+399,2014,Ahmedabad,2014-04-25,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,3,,Narendra Modi Stadium,Umpire A,Umpire B
+400,2014,Chennai,2014-04-02,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,normal,0,Sunrisers Hyderabad,0,4,,MA Chidambaram Stadium,Umpire A,Umpire B
+401,2014,Hyderabad,2014-04-03,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Mumbai Indians,56,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+402,2014,Chennai,2014-04-26,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,normal,0,Punjab Kings,31,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+403,2014,Jaipur,2014-04-24,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,normal,0,Royal Challengers Bangalore,0,7,,Sawai Mansingh Stadium,Umpire A,Umpire B
+404,2014,Delhi,2014-04-10,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,1,,Feroz Shah Kotla,Umpire A,Umpire B
+405,2014,Mumbai,2014-04-17,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,normal,0,Mumbai Indians,0,6,,Wankhede Stadium,Umpire A,Umpire B
+406,2014,Jaipur,2014-04-25,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,normal,0,Chennai Super Kings,20,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+407,2014,Hyderabad,2014-04-16,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Mumbai Indians,0,2,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+408,2014,Jaipur,2014-04-12,Punjab Kings,Delhi Capitals,Punjab Kings,field,normal,0,Delhi Capitals,26,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+409,2014,Chennai,2014-04-02,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,5,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+410,2014,Mumbai,2014-04-06,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,3,,Wankhede Stadium,Umpire A,Umpire B
+411,2014,Mumbai,2014-04-30,Mumbai Indians,Delhi Capitals,Delhi Capitals,bat,normal,0,Mumbai Indians,0,7,,Brabourne Stadium,Umpire A,Umpire B
+412,2014,Chennai,2014-04-06,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,11,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+413,2014,Lucknow,2014-04-28,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,8,,Ekana Cricket Stadium,Umpire A,Umpire B
+414,2014,Bangalore,2014-04-12,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,6,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+415,2015,Ahmedabad,2015-04-25,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Kolkata Knight Riders,0,8,,Narendra Modi Stadium,Umpire A,Umpire B
+416,2015,Lucknow,2015-04-01,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,normal,0,Rajasthan Royals,0,7,,Ekana Cricket Stadium,Umpire A,Umpire B
+417,2015,Jaipur,2015-04-28,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,7,,Sawai Mansingh Stadium,Umpire A,Umpire B
+418,2015,Delhi,2015-04-05,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,normal,0,Mumbai Indians,12,0,,Feroz Shah Kotla,Umpire A,Umpire B
+419,2015,Mumbai,2015-04-15,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,normal,0,Mumbai Indians,52,0,,Wankhede Stadium,Umpire A,Umpire B
+420,2015,Chennai,2015-04-14,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,1,,MA Chidambaram Stadium,Umpire A,Umpire B
+421,2015,Bangalore,2015-04-23,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,normal,0,Royal Challengers Bangalore,55,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+422,2015,Chandigarh,2015-04-05,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Rajasthan Royals,0,4,,PCA Stadium Mohali,Umpire A,Umpire B
+423,2015,Chennai,2015-04-04,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,normal,0,Punjab Kings,57,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+424,2015,Delhi,2015-04-03,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Rajasthan Royals,20,0,,Feroz Shah Kotla,Umpire A,Umpire B
+425,2015,Navi Mumbai,2015-04-05,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Royal Challengers Bangalore,0,6,,DY Patil Stadium,Umpire A,Umpire B
+426,2015,Delhi,2015-04-09,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Chennai Super Kings,43,0,,Feroz Shah Kotla,Umpire A,Umpire B
+427,2015,Hyderabad,2015-04-26,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,normal,0,Royal Challengers Bangalore,0,2,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+428,2015,Mumbai,2015-04-12,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,bat,normal,0,Mumbai Indians,0,7,,Wankhede Stadium,Umpire A,Umpire B
+429,2015,Ahmedabad,2015-04-07,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Chennai Super Kings,0,2,,Narendra Modi Stadium,Umpire A,Umpire B
+430,2015,Kolkata,2015-04-02,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,normal,0,Punjab Kings,0,8,,Eden Gardens,Umpire A,Umpire B
+431,2015,Hyderabad,2015-04-06,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,7,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+432,2015,Kolkata,2015-04-02,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,3,,Eden Gardens,Umpire A,Umpire B
+433,2015,Bangalore,2015-04-02,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,normal,0,Kolkata Knight Riders,66,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+434,2015,Hyderabad,2015-04-08,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,9,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+435,2015,Mumbai,2015-04-12,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Mumbai Indians,67,0,,Brabourne Stadium,Umpire A,Umpire B
+436,2015,Bangalore,2015-04-01,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,normal,0,Kolkata Knight Riders,0,4,,Chinnaswamy Stadium,Umpire A,Umpire B
+437,2015,Chandigarh,2015-04-08,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,17,0,,PCA Stadium Mohali,Umpire A,Umpire B
+438,2015,Lucknow,2015-04-12,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,54,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+439,2015,Delhi,2015-04-23,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,normal,0,Royal Challengers Bangalore,8,0,,Feroz Shah Kotla,Umpire A,Umpire B
+440,2015,Ahmedabad,2015-04-18,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,68,0,,Narendra Modi Stadium,Umpire A,Umpire B
+441,2015,Chandigarh,2015-04-01,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,normal,0,Chennai Super Kings,0,4,,PCA Stadium Mohali,Umpire A,Umpire B
+442,2015,Jaipur,2015-04-30,Punjab Kings,Mumbai Indians,Punjab Kings,bat,normal,0,Mumbai Indians,0,3,,Sawai Mansingh Stadium,Umpire A,Umpire B
+443,2015,Mumbai,2015-04-28,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,normal,0,Rajasthan Royals,72,0,,Wankhede Stadium,Umpire A,Umpire B
+444,2015,Jaipur,2015-04-05,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,normal,0,Rajasthan Royals,0,6,,Sawai Mansingh Stadium,Umpire A,Umpire B
+445,2015,Hyderabad,2015-04-23,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,9,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+446,2015,Navi Mumbai,2015-04-05,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,5,,DY Patil Stadium,Umpire A,Umpire B
+447,2015,Mumbai,2015-04-30,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Royal Challengers Bangalore,0,6,,Wankhede Stadium,Umpire A,Umpire B
+448,2015,Ahmedabad,2015-04-08,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,2,,Narendra Modi Stadium,Umpire A,Umpire B
+449,2015,Kolkata,2015-04-07,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,5,,Eden Gardens,Umpire A,Umpire B
+450,2015,Chennai,2015-04-02,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,normal,0,Kolkata Knight Riders,5,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+451,2015,Mumbai,2015-04-29,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,68,0,,Brabourne Stadium,Umpire A,Umpire B
+452,2015,Lucknow,2015-04-21,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,78,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+453,2015,Chandigarh,2015-04-09,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,normal,0,Chennai Super Kings,0,6,,PCA Stadium Mohali,Umpire A,Umpire B
+454,2015,Jaipur,2015-04-18,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,2,,Sawai Mansingh Stadium,Umpire A,Umpire B
+455,2015,Ahmedabad,2015-04-20,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Chennai Super Kings,0,3,,Narendra Modi Stadium,Umpire A,Umpire B
+456,2015,Mumbai,2015-04-14,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,4,,Wankhede Stadium,Umpire A,Umpire B
+457,2015,Bangalore,2015-04-19,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Delhi Capitals,0,7,,Chinnaswamy Stadium,Umpire A,Umpire B
+458,2015,Mumbai,2015-04-27,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Punjab Kings,0,5,,Wankhede Stadium,Umpire A,Umpire B
+459,2015,Chennai,2015-04-03,Punjab Kings,Chennai Super Kings,Punjab Kings,bat,normal,0,Chennai Super Kings,0,5,,MA Chidambaram Stadium,Umpire A,Umpire B
+460,2015,Chennai,2015-04-03,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Punjab Kings,38,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+461,2015,Jaipur,2015-04-09,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,1,,Sawai Mansingh Stadium,Umpire A,Umpire B
+462,2015,Bangalore,2015-04-25,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,normal,0,Kolkata Knight Riders,24,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+463,2015,Navi Mumbai,2015-04-08,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Chennai Super Kings,80,0,,DY Patil Stadium,Umpire A,Umpire B
+464,2015,Hyderabad,2015-04-16,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Mumbai Indians,35,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+465,2015,Hyderabad,2015-04-06,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,normal,0,Mumbai Indians,0,8,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+466,2015,Delhi,2015-04-07,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,60,0,,Feroz Shah Kotla,Umpire A,Umpire B
+467,2015,Ahmedabad,2015-04-03,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Royal Challengers Bangalore,13,0,,Narendra Modi Stadium,Umpire A,Umpire B
+468,2015,Hyderabad,2015-04-26,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,normal,0,Sunrisers Hyderabad,6,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+469,2015,Hyderabad,2015-04-25,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,79,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+470,2015,Ahmedabad,2015-04-29,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,normal,0,Mumbai Indians,49,0,,Narendra Modi Stadium,Umpire A,Umpire B
+471,2015,Hyderabad,2015-04-13,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,5,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+472,2015,Ahmedabad,2015-04-23,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,normal,0,Royal Challengers Bangalore,0,6,,Narendra Modi Stadium,Umpire A,Umpire B
+473,2015,Mumbai,2015-04-11,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,normal,0,Kolkata Knight Riders,7,0,,Brabourne Stadium,Umpire A,Umpire B
+474,2015,Bangalore,2015-04-05,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,34,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+475,2016,Chandigarh,2016-04-07,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,normal,0,Delhi Capitals,16,0,,PCA Stadium Mohali,Umpire A,Umpire B
+476,2016,Hyderabad,2016-04-26,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,normal,0,Punjab Kings,70,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+477,2016,Bangalore,2016-04-29,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,72,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+478,2016,Delhi,2016-04-02,Mumbai Indians,Chennai Super Kings,Mumbai Indians,bat,normal,0,Chennai Super Kings,0,8,,Feroz Shah Kotla,Umpire A,Umpire B
+479,2016,Delhi,2016-04-13,Rajasthan Royals,Punjab Kings,Punjab Kings,field,normal,0,Rajasthan Royals,69,0,,Feroz Shah Kotla,Umpire A,Umpire B
+480,2016,Mumbai,2016-04-06,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,8,,Wankhede Stadium,Umpire A,Umpire B
+481,2016,Lucknow,2016-04-24,Punjab Kings,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,5,,Ekana Cricket Stadium,Umpire A,Umpire B
+482,2016,Mumbai,2016-04-28,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Chennai Super Kings,0,4,,Wankhede Stadium,Umpire A,Umpire B
+483,2016,Delhi,2016-04-01,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,normal,0,Rajasthan Royals,70,0,,Feroz Shah Kotla,Umpire A,Umpire B
+484,2016,Kolkata,2016-04-23,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,bat,normal,0,Kolkata Knight Riders,0,5,,Eden Gardens,Umpire A,Umpire B
+485,2016,Hyderabad,2016-04-10,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,8,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+486,2016,Chennai,2016-04-10,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,normal,0,Delhi Capitals,41,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+487,2016,Chennai,2016-04-09,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Chennai Super Kings,40,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+488,2016,Kolkata,2016-04-22,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,normal,0,Delhi Capitals,56,0,,Eden Gardens,Umpire A,Umpire B
+489,2016,Kolkata,2016-04-30,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,normal,0,Punjab Kings,38,0,,Eden Gardens,Umpire A,Umpire B
+490,2016,Hyderabad,2016-04-22,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,normal,0,Kolkata Knight Riders,0,4,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+491,2016,Jaipur,2016-04-06,Punjab Kings,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,76,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+492,2016,Chandigarh,2016-04-25,Delhi Capitals,Mumbai Indians,Delhi Capitals,field,normal,0,Mumbai Indians,76,0,,PCA Stadium Mohali,Umpire A,Umpire B
+493,2016,Jaipur,2016-04-14,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,normal,0,Rajasthan Royals,0,5,,Sawai Mansingh Stadium,Umpire A,Umpire B
+494,2016,Bangalore,2016-04-02,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Rajasthan Royals,65,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+495,2016,Delhi,2016-04-02,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,normal,0,Kolkata Knight Riders,57,0,,Feroz Shah Kotla,Umpire A,Umpire B
+496,2016,Delhi,2016-04-05,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,field,normal,0,Royal Challengers Bangalore,63,0,,Feroz Shah Kotla,Umpire A,Umpire B
+497,2016,Mumbai,2016-04-11,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,normal,0,Rajasthan Royals,27,0,,Brabourne Stadium,Umpire A,Umpire B
+498,2016,Chandigarh,2016-04-19,Mumbai Indians,Punjab Kings,Punjab Kings,bat,normal,0,Punjab Kings,26,0,,PCA Stadium Mohali,Umpire A,Umpire B
+499,2016,Chennai,2016-04-14,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,normal,0,Kolkata Knight Riders,56,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+500,2016,Mumbai,2016-04-29,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,normal,0,Punjab Kings,6,0,,Wankhede Stadium,Umpire A,Umpire B
+501,2016,Lucknow,2016-04-08,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,normal,0,Rajasthan Royals,36,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+502,2016,Kolkata,2016-04-06,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,5,,Eden Gardens,Umpire A,Umpire B
+503,2016,Mumbai,2016-04-20,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,9,,Wankhede Stadium,Umpire A,Umpire B
+504,2016,Navi Mumbai,2016-04-12,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,normal,0,Kolkata Knight Riders,67,0,,DY Patil Stadium,Umpire A,Umpire B
+505,2016,Hyderabad,2016-04-07,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,normal,0,Chennai Super Kings,0,3,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+506,2016,Lucknow,2016-04-13,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,normal,0,Delhi Capitals,0,1,,Ekana Cricket Stadium,Umpire A,Umpire B
+507,2016,Lucknow,2016-04-02,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,normal,0,Delhi Capitals,7,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+508,2016,Chandigarh,2016-04-23,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,65,0,,PCA Stadium Mohali,Umpire A,Umpire B
+509,2016,Mumbai,2016-04-22,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,field,normal,0,Chennai Super Kings,17,0,,Brabourne Stadium,Umpire A,Umpire B
+510,2016,Ahmedabad,2016-04-17,Delhi Capitals,Punjab Kings,Delhi Capitals,field,normal,0,Punjab Kings,18,0,,Narendra Modi Stadium,Umpire A,Umpire B
+511,2016,Chennai,2016-04-25,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,4,,MA Chidambaram Stadium,Umpire A,Umpire B
+512,2016,Lucknow,2016-04-06,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,normal,0,Sunrisers Hyderabad,42,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+513,2016,Chandigarh,2016-04-01,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,normal,0,Mumbai Indians,0,1,,PCA Stadium Mohali,Umpire A,Umpire B
+514,2016,Ahmedabad,2016-04-03,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,70,0,,Narendra Modi Stadium,Umpire A,Umpire B
+515,2016,Navi Mumbai,2016-04-09,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,field,normal,0,Royal Challengers Bangalore,42,0,,DY Patil Stadium,Umpire A,Umpire B
+516,2016,Chennai,2016-04-26,Punjab Kings,Mumbai Indians,Punjab Kings,bat,normal,0,Punjab Kings,51,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+517,2016,Mumbai,2016-04-01,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,normal,0,Rajasthan Royals,10,0,,Brabourne Stadium,Umpire A,Umpire B
+518,2016,Navi Mumbai,2016-04-20,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,8,,DY Patil Stadium,Umpire A,Umpire B
+519,2016,Chennai,2016-04-13,Delhi Capitals,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,7,,MA Chidambaram Stadium,Umpire A,Umpire B
+520,2016,Hyderabad,2016-04-04,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Punjab Kings,26,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+521,2016,Mumbai,2016-04-26,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,normal,0,Rajasthan Royals,0,8,,Brabourne Stadium,Umpire A,Umpire B
+522,2016,Ahmedabad,2016-04-16,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,normal,0,Punjab Kings,21,0,,Narendra Modi Stadium,Umpire A,Umpire B
+523,2016,Hyderabad,2016-04-01,Punjab Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Punjab Kings,0,6,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+524,2016,Jaipur,2016-04-16,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,field,normal,0,Rajasthan Royals,36,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+525,2016,Navi Mumbai,2016-04-29,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,normal,0,Punjab Kings,76,0,,DY Patil Stadium,Umpire A,Umpire B
+526,2016,Navi Mumbai,2016-04-03,Mumbai Indians,Punjab Kings,Mumbai Indians,field,normal,0,Punjab Kings,26,0,,DY Patil Stadium,Umpire A,Umpire B
+527,2016,Delhi,2016-04-18,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,4,,Feroz Shah Kotla,Umpire A,Umpire B
+528,2016,Delhi,2016-04-15,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,normal,0,Kolkata Knight Riders,78,0,,Feroz Shah Kotla,Umpire A,Umpire B
+529,2016,Chandigarh,2016-04-24,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,8,,PCA Stadium Mohali,Umpire A,Umpire B
+530,2016,Hyderabad,2016-04-27,Mumbai Indians,Punjab Kings,Punjab Kings,bat,normal,0,Punjab Kings,5,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+531,2016,Ahmedabad,2016-04-11,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,63,0,,Narendra Modi Stadium,Umpire A,Umpire B
+532,2016,Mumbai,2016-04-23,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,8,,Wankhede Stadium,Umpire A,Umpire B
+533,2016,Chandigarh,2016-04-01,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,normal,0,Rajasthan Royals,33,0,,PCA Stadium Mohali,Umpire A,Umpire B
+534,2016,Navi Mumbai,2016-04-29,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Rajasthan Royals,10,0,,DY Patil Stadium,Umpire A,Umpire B
+535,2017,Kolkata,2017-04-07,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Royal Challengers Bangalore,0,4,,Eden Gardens,Umpire A,Umpire B
+536,2017,Hyderabad,2017-04-23,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Sunrisers Hyderabad,29,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+537,2017,Hyderabad,2017-04-15,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,normal,0,Rajasthan Royals,62,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+538,2017,Mumbai,2017-04-30,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,normal,0,Kolkata Knight Riders,66,0,,Wankhede Stadium,Umpire A,Umpire B
+539,2017,Ahmedabad,2017-04-17,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,normal,0,Rajasthan Royals,0,6,,Narendra Modi Stadium,Umpire A,Umpire B
+540,2017,Ahmedabad,2017-04-10,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,6,,Narendra Modi Stadium,Umpire A,Umpire B
+541,2017,Kolkata,2017-04-10,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,normal,0,Sunrisers Hyderabad,70,0,,Eden Gardens,Umpire A,Umpire B
+542,2017,Mumbai,2017-04-22,Rajasthan Royals,Punjab Kings,Rajasthan Royals,bat,normal,0,Punjab Kings,0,5,,Brabourne Stadium,Umpire A,Umpire B
+543,2017,Kolkata,2017-04-18,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,normal,0,Punjab Kings,50,0,,Eden Gardens,Umpire A,Umpire B
+544,2017,Ahmedabad,2017-04-26,Punjab Kings,Delhi Capitals,Delhi Capitals,field,normal,0,Punjab Kings,59,0,,Narendra Modi Stadium,Umpire A,Umpire B
+545,2017,Chennai,2017-04-07,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,normal,0,Mumbai Indians,0,1,,MA Chidambaram Stadium,Umpire A,Umpire B
+546,2017,Kolkata,2017-04-23,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,1,,Eden Gardens,Umpire A,Umpire B
+547,2017,Lucknow,2017-04-20,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,normal,0,Chennai Super Kings,18,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+548,2017,Navi Mumbai,2017-04-23,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,41,0,,DY Patil Stadium,Umpire A,Umpire B
+549,2017,Hyderabad,2017-04-01,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Mumbai Indians,11,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+550,2017,Ahmedabad,2017-04-25,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,52,0,,Narendra Modi Stadium,Umpire A,Umpire B
+551,2017,Mumbai,2017-04-06,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,normal,0,Sunrisers Hyderabad,14,0,,Brabourne Stadium,Umpire A,Umpire B
+552,2017,Lucknow,2017-04-18,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,5,,Ekana Cricket Stadium,Umpire A,Umpire B
+553,2017,Kolkata,2017-04-02,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Delhi Capitals,0,3,,Eden Gardens,Umpire A,Umpire B
+554,2017,Ahmedabad,2017-04-12,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,9,,Narendra Modi Stadium,Umpire A,Umpire B
+555,2017,Mumbai,2017-04-03,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,71,0,,Brabourne Stadium,Umpire A,Umpire B
+556,2017,Lucknow,2017-04-22,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Royal Challengers Bangalore,0,4,,Ekana Cricket Stadium,Umpire A,Umpire B
+557,2017,Jaipur,2017-04-16,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,72,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+558,2017,Navi Mumbai,2017-04-02,Mumbai Indians,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,4,,DY Patil Stadium,Umpire A,Umpire B
+559,2017,Chennai,2017-04-01,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Rajasthan Royals,41,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+560,2017,Lucknow,2017-04-11,Rajasthan Royals,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,4,,Ekana Cricket Stadium,Umpire A,Umpire B
+561,2017,Kolkata,2017-04-28,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,normal,0,Mumbai Indians,0,4,,Eden Gardens,Umpire A,Umpire B
+562,2017,Chennai,2017-04-24,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,normal,0,Punjab Kings,14,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+563,2017,Chandigarh,2017-04-06,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,normal,0,Royal Challengers Bangalore,0,1,,PCA Stadium Mohali,Umpire A,Umpire B
+564,2017,Chennai,2017-04-21,Delhi Capitals,Punjab Kings,Delhi Capitals,field,normal,0,Punjab Kings,62,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+565,2017,Jaipur,2017-04-01,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,normal,0,Kolkata Knight Riders,73,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+566,2017,Mumbai,2017-04-04,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,normal,0,Sunrisers Hyderabad,0,9,,Brabourne Stadium,Umpire A,Umpire B
+567,2017,Navi Mumbai,2017-04-13,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Delhi Capitals,0,8,,DY Patil Stadium,Umpire A,Umpire B
+568,2017,Navi Mumbai,2017-04-05,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,4,,DY Patil Stadium,Umpire A,Umpire B
+569,2017,Lucknow,2017-04-01,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,bat,normal,0,Sunrisers Hyderabad,0,6,,Ekana Cricket Stadium,Umpire A,Umpire B
+570,2017,Mumbai,2017-04-10,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,2,,Wankhede Stadium,Umpire A,Umpire B
+571,2017,Mumbai,2017-04-05,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,70,0,,Brabourne Stadium,Umpire A,Umpire B
+572,2017,Delhi,2017-04-28,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Royal Challengers Bangalore,0,1,,Feroz Shah Kotla,Umpire A,Umpire B
+573,2017,Lucknow,2017-04-04,Punjab Kings,Rajasthan Royals,Punjab Kings,field,normal,0,Rajasthan Royals,37,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+574,2017,Ahmedabad,2017-04-04,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,4,,Narendra Modi Stadium,Umpire A,Umpire B
+575,2017,Chennai,2017-04-20,Delhi Capitals,Punjab Kings,Delhi Capitals,field,normal,0,Punjab Kings,47,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+576,2017,Ahmedabad,2017-04-06,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,normal,0,Rajasthan Royals,59,0,,Narendra Modi Stadium,Umpire A,Umpire B
+577,2017,Delhi,2017-04-05,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,normal,0,Mumbai Indians,0,6,,Feroz Shah Kotla,Umpire A,Umpire B
+578,2017,Chandigarh,2017-04-18,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Rajasthan Royals,67,0,,PCA Stadium Mohali,Umpire A,Umpire B
+579,2017,Navi Mumbai,2017-04-29,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,normal,0,Punjab Kings,22,0,,DY Patil Stadium,Umpire A,Umpire B
+580,2017,Mumbai,2017-04-21,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,69,0,,Brabourne Stadium,Umpire A,Umpire B
+581,2017,Ahmedabad,2017-04-09,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,75,0,,Narendra Modi Stadium,Umpire A,Umpire B
+582,2017,Kolkata,2017-04-05,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,5,,Eden Gardens,Umpire A,Umpire B
+583,2017,Lucknow,2017-04-22,Punjab Kings,Delhi Capitals,Punjab Kings,field,normal,0,Punjab Kings,0,1,,Ekana Cricket Stadium,Umpire A,Umpire B
+584,2017,Ahmedabad,2017-04-19,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,normal,0,Sunrisers Hyderabad,0,3,,Narendra Modi Stadium,Umpire A,Umpire B
+585,2017,Mumbai,2017-04-08,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,8,,Brabourne Stadium,Umpire A,Umpire B
+586,2017,Jaipur,2017-04-30,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,normal,0,Chennai Super Kings,71,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+587,2017,Chandigarh,2017-04-04,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Rajasthan Royals,0,6,,PCA Stadium Mohali,Umpire A,Umpire B
+588,2017,Mumbai,2017-04-12,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Delhi Capitals,0,7,,Brabourne Stadium,Umpire A,Umpire B
+589,2017,Bangalore,2017-04-27,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,50,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+590,2017,Chandigarh,2017-04-03,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,normal,0,Rajasthan Royals,34,0,,PCA Stadium Mohali,Umpire A,Umpire B
+591,2017,Kolkata,2017-04-22,Delhi Capitals,Chennai Super Kings,Delhi Capitals,bat,normal,0,Chennai Super Kings,0,2,,Eden Gardens,Umpire A,Umpire B
+592,2017,Jaipur,2017-04-07,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,normal,0,Punjab Kings,66,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+593,2017,Hyderabad,2017-04-05,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,normal,0,Rajasthan Royals,0,3,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+594,2017,Kolkata,2017-04-17,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,normal,0,Delhi Capitals,0,3,,Eden Gardens,Umpire A,Umpire B
+595,2018,Ahmedabad,2018-04-15,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,normal,0,Delhi Capitals,32,0,,Narendra Modi Stadium,Umpire A,Umpire B
+596,2018,Chandigarh,2018-04-26,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,normal,0,Punjab Kings,23,0,,PCA Stadium Mohali,Umpire A,Umpire B
+597,2018,Navi Mumbai,2018-04-30,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,48,0,,DY Patil Stadium,Umpire A,Umpire B
+598,2018,Ahmedabad,2018-04-04,Punjab Kings,Delhi Capitals,Punjab Kings,bat,normal,0,Delhi Capitals,0,3,,Narendra Modi Stadium,Umpire A,Umpire B
+599,2018,Lucknow,2018-04-16,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,27,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+600,2018,Lucknow,2018-04-29,Mumbai Indians,Sunrisers Hyderabad,Mumbai Indians,bat,normal,0,Mumbai Indians,21,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+601,2018,Navi Mumbai,2018-04-23,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,1,,DY Patil Stadium,Umpire A,Umpire B
+602,2018,Chandigarh,2018-04-04,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,normal,0,Sunrisers Hyderabad,78,0,,PCA Stadium Mohali,Umpire A,Umpire B
+603,2018,Bangalore,2018-04-10,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,15,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+604,2018,Delhi,2018-04-17,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,20,0,,Feroz Shah Kotla,Umpire A,Umpire B
+605,2018,Navi Mumbai,2018-04-05,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,normal,0,Kolkata Knight Riders,18,0,,DY Patil Stadium,Umpire A,Umpire B
+606,2018,Ahmedabad,2018-04-19,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,normal,0,Sunrisers Hyderabad,59,0,,Narendra Modi Stadium,Umpire A,Umpire B
+607,2018,Bangalore,2018-04-16,Rajasthan Royals,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,76,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+608,2018,Lucknow,2018-04-12,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,normal,0,Royal Challengers Bangalore,78,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+609,2018,Kolkata,2018-04-04,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,normal,0,Rajasthan Royals,0,3,,Eden Gardens,Umpire A,Umpire B
+610,2018,Hyderabad,2018-04-26,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,normal,0,Kolkata Knight Riders,0,1,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+611,2018,Kolkata,2018-04-08,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,5,,Eden Gardens,Umpire A,Umpire B
+612,2018,Ahmedabad,2018-04-20,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,field,normal,0,Mumbai Indians,56,0,,Narendra Modi Stadium,Umpire A,Umpire B
+613,2018,Ahmedabad,2018-04-01,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,normal,0,Delhi Capitals,61,0,,Narendra Modi Stadium,Umpire A,Umpire B
+614,2018,Navi Mumbai,2018-04-17,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Kolkata Knight Riders,0,9,,DY Patil Stadium,Umpire A,Umpire B
+615,2018,Kolkata,2018-04-06,Kolkata Knight Riders,Delhi Capitals,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,1,,Eden Gardens,Umpire A,Umpire B
+616,2018,Hyderabad,2018-04-17,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Chennai Super Kings,30,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+617,2018,Mumbai,2018-04-30,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,normal,0,Mumbai Indians,76,0,,Brabourne Stadium,Umpire A,Umpire B
+618,2018,Bangalore,2018-04-19,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,normal,0,Rajasthan Royals,56,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+619,2018,Kolkata,2018-04-10,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,69,0,,Eden Gardens,Umpire A,Umpire B
+620,2018,Lucknow,2018-04-19,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,normal,0,Rajasthan Royals,53,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+621,2018,Delhi,2018-04-28,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Punjab Kings,80,0,,Feroz Shah Kotla,Umpire A,Umpire B
+622,2018,Chennai,2018-04-22,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Mumbai Indians,0,4,,MA Chidambaram Stadium,Umpire A,Umpire B
+623,2018,Jaipur,2018-04-23,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Kolkata Knight Riders,6,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+624,2018,Bangalore,2018-04-03,Delhi Capitals,Chennai Super Kings,Delhi Capitals,field,normal,0,Chennai Super Kings,48,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+625,2018,Jaipur,2018-04-06,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,39,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+626,2018,Mumbai,2018-04-07,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,38,0,,Brabourne Stadium,Umpire A,Umpire B
+627,2018,Delhi,2018-04-30,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,20,0,,Feroz Shah Kotla,Umpire A,Umpire B
+628,2018,Navi Mumbai,2018-04-02,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,74,0,,DY Patil Stadium,Umpire A,Umpire B
+629,2018,Ahmedabad,2018-04-28,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Punjab Kings,78,0,,Narendra Modi Stadium,Umpire A,Umpire B
+630,2018,Kolkata,2018-04-02,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,3,,Eden Gardens,Umpire A,Umpire B
+631,2018,Lucknow,2018-04-15,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,3,,Ekana Cricket Stadium,Umpire A,Umpire B
+632,2018,Lucknow,2018-04-22,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Chennai Super Kings,6,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+633,2018,Ahmedabad,2018-04-06,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,5,,Narendra Modi Stadium,Umpire A,Umpire B
+634,2018,Bangalore,2018-04-14,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,8,,Chinnaswamy Stadium,Umpire A,Umpire B
+635,2018,Mumbai,2018-04-15,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,normal,0,Kolkata Knight Riders,40,0,,Brabourne Stadium,Umpire A,Umpire B
+636,2018,Kolkata,2018-04-18,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,35,0,,Eden Gardens,Umpire A,Umpire B
+637,2018,Hyderabad,2018-04-16,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,24,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+638,2018,Hyderabad,2018-04-18,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,71,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+639,2018,Chandigarh,2018-04-02,Rajasthan Royals,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Rajasthan Royals,77,0,,PCA Stadium Mohali,Umpire A,Umpire B
+640,2018,Mumbai,2018-04-16,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,normal,0,Mumbai Indians,0,5,,Brabourne Stadium,Umpire A,Umpire B
+641,2018,Mumbai,2018-04-18,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,9,,Brabourne Stadium,Umpire A,Umpire B
+642,2018,Mumbai,2018-04-19,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Delhi Capitals,0,4,,Wankhede Stadium,Umpire A,Umpire B
+643,2018,Bangalore,2018-04-25,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Royal Challengers Bangalore,67,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+644,2018,Hyderabad,2018-04-28,Punjab Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Punjab Kings,23,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+645,2018,Jaipur,2018-04-03,Royal Challengers Bangalore,Rajasthan Royals,Rajasthan Royals,field,normal,0,Royal Challengers Bangalore,14,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+646,2018,Delhi,2018-04-20,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,normal,0,Royal Challengers Bangalore,39,0,,Feroz Shah Kotla,Umpire A,Umpire B
+647,2018,Chandigarh,2018-04-28,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Sunrisers Hyderabad,28,0,,PCA Stadium Mohali,Umpire A,Umpire B
+648,2018,Mumbai,2018-04-07,Mumbai Indians,Chennai Super Kings,Mumbai Indians,field,normal,0,Chennai Super Kings,15,0,,Brabourne Stadium,Umpire A,Umpire B
+649,2018,Chennai,2018-04-18,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,65,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+650,2018,Hyderabad,2018-04-03,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,normal,0,Punjab Kings,0,3,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+651,2018,Delhi,2018-04-05,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,normal,0,Royal Challengers Bangalore,21,0,,Feroz Shah Kotla,Umpire A,Umpire B
+652,2018,Mumbai,2018-04-28,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,normal,0,Royal Challengers Bangalore,64,0,,Wankhede Stadium,Umpire A,Umpire B
+653,2018,Chandigarh,2018-04-21,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,normal,0,Delhi Capitals,63,0,,PCA Stadium Mohali,Umpire A,Umpire B
+654,2018,Navi Mumbai,2018-04-26,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,normal,0,Sunrisers Hyderabad,34,0,,DY Patil Stadium,Umpire A,Umpire B
+655,2019,Bangalore,2019-04-01,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,5,,Chinnaswamy Stadium,Umpire A,Umpire B
+656,2019,Kolkata,2019-04-23,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,1,,Eden Gardens,Umpire A,Umpire B
+657,2019,Chandigarh,2019-04-20,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,42,0,,PCA Stadium Mohali,Umpire A,Umpire B
+658,2019,Mumbai,2019-04-14,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Kolkata Knight Riders,0,9,,Wankhede Stadium,Umpire A,Umpire B
+659,2019,Kolkata,2019-04-14,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,2,,Eden Gardens,Umpire A,Umpire B
+660,2019,Ahmedabad,2019-04-26,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,field,normal,0,Kolkata Knight Riders,73,0,,Narendra Modi Stadium,Umpire A,Umpire B
+661,2019,Delhi,2019-04-21,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,bat,normal,0,Kolkata Knight Riders,0,2,,Feroz Shah Kotla,Umpire A,Umpire B
+662,2019,Chandigarh,2019-04-05,Punjab Kings,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,1,,PCA Stadium Mohali,Umpire A,Umpire B
+663,2019,Mumbai,2019-04-23,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,normal,0,Delhi Capitals,0,3,,Wankhede Stadium,Umpire A,Umpire B
+664,2019,Mumbai,2019-04-07,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,normal,0,Rajasthan Royals,0,8,,Wankhede Stadium,Umpire A,Umpire B
+665,2019,Bangalore,2019-04-11,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Rajasthan Royals,9,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+666,2019,Kolkata,2019-04-18,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Sunrisers Hyderabad,14,0,,Eden Gardens,Umpire A,Umpire B
+667,2019,Delhi,2019-04-25,Punjab Kings,Chennai Super Kings,Chennai Super Kings,field,normal,0,Punjab Kings,20,0,,Feroz Shah Kotla,Umpire A,Umpire B
+668,2019,Chandigarh,2019-04-17,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,normal,0,Punjab Kings,0,2,,PCA Stadium Mohali,Umpire A,Umpire B
+669,2019,Hyderabad,2019-04-24,Kolkata Knight Riders,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,1,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+670,2019,Chandigarh,2019-04-28,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Chennai Super Kings,0,1,,PCA Stadium Mohali,Umpire A,Umpire B
+671,2019,Delhi,2019-04-19,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,5,,Feroz Shah Kotla,Umpire A,Umpire B
+672,2019,Delhi,2019-04-23,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,bat,normal,0,Chennai Super Kings,65,0,,Feroz Shah Kotla,Umpire A,Umpire B
+673,2019,Chennai,2019-04-30,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,48,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+674,2019,Jaipur,2019-04-11,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,normal,0,Punjab Kings,0,4,,Sawai Mansingh Stadium,Umpire A,Umpire B
+675,2019,Chandigarh,2019-04-24,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,normal,0,Rajasthan Royals,50,0,,PCA Stadium Mohali,Umpire A,Umpire B
+676,2019,Mumbai,2019-04-23,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,normal,0,Royal Challengers Bangalore,74,0,,Wankhede Stadium,Umpire A,Umpire B
+677,2019,Ahmedabad,2019-04-09,Punjab Kings,Chennai Super Kings,Punjab Kings,field,normal,0,Punjab Kings,0,8,,Narendra Modi Stadium,Umpire A,Umpire B
+678,2019,Lucknow,2019-04-18,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,5,,Ekana Cricket Stadium,Umpire A,Umpire B
+679,2019,Mumbai,2019-04-25,Rajasthan Royals,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,51,0,,Wankhede Stadium,Umpire A,Umpire B
+680,2019,Mumbai,2019-04-25,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,8,,Brabourne Stadium,Umpire A,Umpire B
+681,2019,Bangalore,2019-04-04,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,normal,0,Royal Challengers Bangalore,19,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+682,2019,Kolkata,2019-04-07,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,normal,0,Mumbai Indians,0,8,,Eden Gardens,Umpire A,Umpire B
+683,2019,Ahmedabad,2019-04-02,Chennai Super Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,5,,Narendra Modi Stadium,Umpire A,Umpire B
+684,2019,Ahmedabad,2019-04-21,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,normal,0,Rajasthan Royals,31,0,,Narendra Modi Stadium,Umpire A,Umpire B
+685,2019,Chennai,2019-04-27,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Punjab Kings,0,7,,MA Chidambaram Stadium,Umpire A,Umpire B
+686,2019,Mumbai,2019-04-27,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,field,normal,0,Sunrisers Hyderabad,14,0,,Brabourne Stadium,Umpire A,Umpire B
+687,2019,Delhi,2019-04-13,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,normal,0,Delhi Capitals,73,0,,Feroz Shah Kotla,Umpire A,Umpire B
+688,2019,Lucknow,2019-04-14,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,76,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+689,2019,Navi Mumbai,2019-04-29,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Chennai Super Kings,59,0,,DY Patil Stadium,Umpire A,Umpire B
+690,2019,Kolkata,2019-04-20,Chennai Super Kings,Punjab Kings,Punjab Kings,field,normal,0,Chennai Super Kings,73,0,,Eden Gardens,Umpire A,Umpire B
+691,2019,Jaipur,2019-04-27,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Punjab Kings,60,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+692,2019,Delhi,2019-04-12,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,normal,0,Delhi Capitals,37,0,,Feroz Shah Kotla,Umpire A,Umpire B
+693,2019,Hyderabad,2019-04-17,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,normal,0,Punjab Kings,7,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+694,2019,Mumbai,2019-04-01,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,normal,0,Royal Challengers Bangalore,0,6,,Wankhede Stadium,Umpire A,Umpire B
+695,2019,Lucknow,2019-04-05,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,normal,0,Punjab Kings,0,6,,Ekana Cricket Stadium,Umpire A,Umpire B
+696,2019,Jaipur,2019-04-03,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,normal,0,Punjab Kings,0,5,,Sawai Mansingh Stadium,Umpire A,Umpire B
+697,2019,Delhi,2019-04-16,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,field,normal,0,Delhi Capitals,27,0,,Feroz Shah Kotla,Umpire A,Umpire B
+698,2019,Navi Mumbai,2019-04-13,Chennai Super Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,78,0,,DY Patil Stadium,Umpire A,Umpire B
+699,2019,Mumbai,2019-04-14,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Chennai Super Kings,60,0,,Wankhede Stadium,Umpire A,Umpire B
+700,2019,Delhi,2019-04-02,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,9,,Feroz Shah Kotla,Umpire A,Umpire B
+701,2019,Ahmedabad,2019-04-05,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,4,,Narendra Modi Stadium,Umpire A,Umpire B
+702,2019,Mumbai,2019-04-17,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,normal,0,Mumbai Indians,78,0,,Brabourne Stadium,Umpire A,Umpire B
+703,2019,Hyderabad,2019-04-03,Chennai Super Kings,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,6,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+704,2019,Mumbai,2019-04-17,Punjab Kings,Delhi Capitals,Punjab Kings,field,normal,0,Punjab Kings,0,7,,Brabourne Stadium,Umpire A,Umpire B
+705,2019,Mumbai,2019-04-16,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,30,0,,Brabourne Stadium,Umpire A,Umpire B
+706,2019,Ahmedabad,2019-04-25,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,normal,0,Rajasthan Royals,0,5,,Narendra Modi Stadium,Umpire A,Umpire B
+707,2019,Navi Mumbai,2019-04-12,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,59,0,,DY Patil Stadium,Umpire A,Umpire B
+708,2019,Jaipur,2019-04-12,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,26,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+709,2019,Kolkata,2019-04-07,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,34,0,,Eden Gardens,Umpire A,Umpire B
+710,2019,Mumbai,2019-04-20,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,normal,0,Rajasthan Royals,36,0,,Brabourne Stadium,Umpire A,Umpire B
+711,2019,Bangalore,2019-04-10,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,normal,0,Sunrisers Hyderabad,19,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+712,2019,Mumbai,2019-04-07,Punjab Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,32,0,,Wankhede Stadium,Umpire A,Umpire B
+713,2019,Chandigarh,2019-04-02,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,normal,0,Punjab Kings,0,9,,PCA Stadium Mohali,Umpire A,Umpire B
+714,2019,Mumbai,2019-04-02,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,39,0,,Wankhede Stadium,Umpire A,Umpire B
+715,2020,Mumbai,2020-04-28,Punjab Kings,Rajasthan Royals,Punjab Kings,field,normal,0,Rajasthan Royals,51,0,,Wankhede Stadium,Umpire A,Umpire B
+716,2020,Bangalore,2020-04-23,Chennai Super Kings,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,70,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+717,2020,Chandigarh,2020-04-18,Chennai Super Kings,Royal Challengers Bangalore,Chennai Super Kings,bat,normal,0,Royal Challengers Bangalore,0,8,,PCA Stadium Mohali,Umpire A,Umpire B
+718,2020,Delhi,2020-04-01,Mumbai Indians,Punjab Kings,Punjab Kings,field,normal,0,Mumbai Indians,25,0,,Feroz Shah Kotla,Umpire A,Umpire B
+719,2020,Jaipur,2020-04-09,Rajasthan Royals,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,9,,Sawai Mansingh Stadium,Umpire A,Umpire B
+720,2020,Bangalore,2020-04-08,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,40,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+721,2020,Hyderabad,2020-04-22,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,71,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+722,2020,Delhi,2020-04-15,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,normal,0,Punjab Kings,47,0,,Feroz Shah Kotla,Umpire A,Umpire B
+723,2020,Navi Mumbai,2020-04-23,Royal Challengers Bangalore,Chennai Super Kings,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,44,0,,DY Patil Stadium,Umpire A,Umpire B
+724,2020,Kolkata,2020-04-24,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,9,,Eden Gardens,Umpire A,Umpire B
+725,2020,Jaipur,2020-04-14,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,57,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+726,2020,Mumbai,2020-04-05,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,18,0,,Brabourne Stadium,Umpire A,Umpire B
+727,2020,Ahmedabad,2020-04-22,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,34,0,,Narendra Modi Stadium,Umpire A,Umpire B
+728,2020,Chennai,2020-04-23,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,65,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+729,2020,Hyderabad,2020-04-08,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,4,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+730,2020,Mumbai,2020-04-25,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,4,,Wankhede Stadium,Umpire A,Umpire B
+731,2020,Kolkata,2020-04-29,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,field,normal,0,Kolkata Knight Riders,63,0,,Eden Gardens,Umpire A,Umpire B
+732,2020,Hyderabad,2020-04-20,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,normal,0,Punjab Kings,55,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+733,2020,Chennai,2020-04-29,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,normal,0,Mumbai Indians,10,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+734,2020,Lucknow,2020-04-25,Kolkata Knight Riders,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,71,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+735,2020,Bangalore,2020-04-15,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,normal,0,Mumbai Indians,41,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+736,2020,Bangalore,2020-04-03,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,62,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+737,2020,Ahmedabad,2020-04-01,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,8,,Narendra Modi Stadium,Umpire A,Umpire B
+738,2020,Ahmedabad,2020-04-23,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,6,,Narendra Modi Stadium,Umpire A,Umpire B
+739,2020,Mumbai,2020-04-21,Royal Challengers Bangalore,Rajasthan Royals,Royal Challengers Bangalore,bat,normal,0,Rajasthan Royals,0,8,,Brabourne Stadium,Umpire A,Umpire B
+740,2020,Lucknow,2020-04-02,Rajasthan Royals,Mumbai Indians,Mumbai Indians,bat,normal,0,Rajasthan Royals,0,7,,Ekana Cricket Stadium,Umpire A,Umpire B
+741,2020,Ahmedabad,2020-04-25,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,27,0,,Narendra Modi Stadium,Umpire A,Umpire B
+742,2020,Bangalore,2020-04-04,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,3,,Chinnaswamy Stadium,Umpire A,Umpire B
+743,2020,Mumbai,2020-04-18,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Royal Challengers Bangalore,0,8,,Wankhede Stadium,Umpire A,Umpire B
+744,2020,Chandigarh,2020-04-15,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,normal,0,Mumbai Indians,65,0,,PCA Stadium Mohali,Umpire A,Umpire B
+745,2020,Chennai,2020-04-20,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,40,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+746,2020,Kolkata,2020-04-05,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,9,0,,Eden Gardens,Umpire A,Umpire B
+747,2020,Ahmedabad,2020-04-04,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,normal,0,Mumbai Indians,11,0,,Narendra Modi Stadium,Umpire A,Umpire B
+748,2020,Kolkata,2020-04-12,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,79,0,,Eden Gardens,Umpire A,Umpire B
+749,2020,Bangalore,2020-04-25,Mumbai Indians,Punjab Kings,Punjab Kings,field,normal,0,Mumbai Indians,13,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+750,2020,Lucknow,2020-04-23,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,normal,0,Punjab Kings,20,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+751,2020,Lucknow,2020-04-04,Delhi Capitals,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,12,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+752,2020,Mumbai,2020-04-09,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Chennai Super Kings,45,0,,Brabourne Stadium,Umpire A,Umpire B
+753,2020,Ahmedabad,2020-04-29,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,3,,Narendra Modi Stadium,Umpire A,Umpire B
+754,2020,Bangalore,2020-04-21,Kolkata Knight Riders,Rajasthan Royals,Kolkata Knight Riders,bat,normal,0,Rajasthan Royals,0,8,,Chinnaswamy Stadium,Umpire A,Umpire B
+755,2020,Delhi,2020-04-18,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,6,,Feroz Shah Kotla,Umpire A,Umpire B
+756,2020,Navi Mumbai,2020-04-10,Kolkata Knight Riders,Mumbai Indians,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,2,,DY Patil Stadium,Umpire A,Umpire B
+757,2020,Lucknow,2020-04-11,Delhi Capitals,Punjab Kings,Punjab Kings,bat,normal,0,Delhi Capitals,0,6,,Ekana Cricket Stadium,Umpire A,Umpire B
+758,2020,Ahmedabad,2020-04-30,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,normal,0,Rajasthan Royals,0,6,,Narendra Modi Stadium,Umpire A,Umpire B
+759,2020,Mumbai,2020-04-29,Punjab Kings,Kolkata Knight Riders,Punjab Kings,field,normal,0,Punjab Kings,0,8,,Wankhede Stadium,Umpire A,Umpire B
+760,2020,Hyderabad,2020-04-18,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,normal,0,Kolkata Knight Riders,45,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+761,2020,Ahmedabad,2020-04-09,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,3,,Narendra Modi Stadium,Umpire A,Umpire B
+762,2020,Hyderabad,2020-04-28,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,normal,0,Mumbai Indians,0,2,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+763,2020,Jaipur,2020-04-29,Delhi Capitals,Rajasthan Royals,Delhi Capitals,field,normal,0,Rajasthan Royals,68,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+764,2020,Chandigarh,2020-04-04,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,27,0,,PCA Stadium Mohali,Umpire A,Umpire B
+765,2020,Mumbai,2020-04-26,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,normal,0,Sunrisers Hyderabad,0,1,,Wankhede Stadium,Umpire A,Umpire B
+766,2020,Kolkata,2020-04-10,Punjab Kings,Delhi Capitals,Punjab Kings,field,normal,0,Delhi Capitals,72,0,,Eden Gardens,Umpire A,Umpire B
+767,2020,Chennai,2020-04-13,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,normal,0,Rajasthan Royals,63,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+768,2020,Bangalore,2020-04-04,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,normal,0,Mumbai Indians,0,1,,Chinnaswamy Stadium,Umpire A,Umpire B
+769,2020,Ahmedabad,2020-04-10,Delhi Capitals,Mumbai Indians,Mumbai Indians,bat,normal,0,Delhi Capitals,0,4,,Narendra Modi Stadium,Umpire A,Umpire B
+770,2020,Jaipur,2020-04-09,Delhi Capitals,Punjab Kings,Punjab Kings,bat,normal,0,Delhi Capitals,0,3,,Sawai Mansingh Stadium,Umpire A,Umpire B
+771,2020,Ahmedabad,2020-04-11,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,normal,0,Mumbai Indians,0,9,,Narendra Modi Stadium,Umpire A,Umpire B
+772,2020,Mumbai,2020-04-20,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Delhi Capitals,0,5,,Brabourne Stadium,Umpire A,Umpire B
+773,2020,Chandigarh,2020-04-04,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,normal,0,Delhi Capitals,0,1,,PCA Stadium Mohali,Umpire A,Umpire B
+774,2020,Chennai,2020-04-20,Sunrisers Hyderabad,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,8,,MA Chidambaram Stadium,Umpire A,Umpire B
+775,2021,Jaipur,2021-04-19,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,bat,normal,0,Rajasthan Royals,64,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+776,2021,Mumbai,2021-04-16,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,64,0,,Brabourne Stadium,Umpire A,Umpire B
+777,2021,Kolkata,2021-04-26,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,6,,Eden Gardens,Umpire A,Umpire B
+778,2021,Chandigarh,2021-04-16,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,bat,normal,0,Rajasthan Royals,49,0,,PCA Stadium Mohali,Umpire A,Umpire B
+779,2021,Kolkata,2021-04-17,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Punjab Kings,21,0,,Eden Gardens,Umpire A,Umpire B
+780,2021,Mumbai,2021-04-26,Chennai Super Kings,Kolkata Knight Riders,Chennai Super Kings,field,normal,0,Kolkata Knight Riders,14,0,,Brabourne Stadium,Umpire A,Umpire B
+781,2021,Chandigarh,2021-04-18,Delhi Capitals,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,4,,PCA Stadium Mohali,Umpire A,Umpire B
+782,2021,Hyderabad,2021-04-26,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,7,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+783,2021,Jaipur,2021-04-24,Sunrisers Hyderabad,Delhi Capitals,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,14,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+784,2021,Ahmedabad,2021-04-06,Punjab Kings,Mumbai Indians,Mumbai Indians,field,normal,0,Punjab Kings,61,0,,Narendra Modi Stadium,Umpire A,Umpire B
+785,2021,Chennai,2021-04-03,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,normal,0,Delhi Capitals,0,1,,MA Chidambaram Stadium,Umpire A,Umpire B
+786,2021,Kolkata,2021-04-18,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,62,0,,Eden Gardens,Umpire A,Umpire B
+787,2021,Ahmedabad,2021-04-10,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Delhi Capitals,0,6,,Narendra Modi Stadium,Umpire A,Umpire B
+788,2021,Mumbai,2021-04-13,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,70,0,,Brabourne Stadium,Umpire A,Umpire B
+789,2021,Bangalore,2021-04-01,Royal Challengers Bangalore,Sunrisers Hyderabad,Royal Challengers Bangalore,field,normal,0,Sunrisers Hyderabad,11,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+790,2021,Bangalore,2021-04-13,Rajasthan Royals,Mumbai Indians,Rajasthan Royals,bat,normal,0,Rajasthan Royals,80,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+791,2021,Hyderabad,2021-04-22,Rajasthan Royals,Punjab Kings,Punjab Kings,field,normal,0,Rajasthan Royals,32,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+792,2021,Kolkata,2021-04-27,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,field,normal,0,Kolkata Knight Riders,51,0,,Eden Gardens,Umpire A,Umpire B
+793,2021,Bangalore,2021-04-05,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,bat,normal,0,Chennai Super Kings,0,1,,Chinnaswamy Stadium,Umpire A,Umpire B
+794,2021,Hyderabad,2021-04-28,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,normal,0,Rajasthan Royals,0,7,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+795,2021,Mumbai,2021-04-18,Punjab Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,59,0,,Brabourne Stadium,Umpire A,Umpire B
+796,2021,Jaipur,2021-04-19,Punjab Kings,Kolkata Knight Riders,Punjab Kings,bat,normal,0,Punjab Kings,5,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+797,2021,Mumbai,2021-04-19,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,field,normal,0,Sunrisers Hyderabad,74,0,,Brabourne Stadium,Umpire A,Umpire B
+798,2021,Mumbai,2021-04-23,Rajasthan Royals,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,8,,Wankhede Stadium,Umpire A,Umpire B
+799,2021,Mumbai,2021-04-29,Chennai Super Kings,Punjab Kings,Punjab Kings,field,normal,0,Chennai Super Kings,71,0,,Brabourne Stadium,Umpire A,Umpire B
+800,2021,Chandigarh,2021-04-18,Chennai Super Kings,Punjab Kings,Chennai Super Kings,field,normal,0,Punjab Kings,48,0,,PCA Stadium Mohali,Umpire A,Umpire B
+801,2021,Chandigarh,2021-04-10,Mumbai Indians,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Mumbai Indians,42,0,,PCA Stadium Mohali,Umpire A,Umpire B
+802,2021,Mumbai,2021-04-19,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,8,,Brabourne Stadium,Umpire A,Umpire B
+803,2021,Mumbai,2021-04-05,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,bat,normal,0,Royal Challengers Bangalore,0,2,,Wankhede Stadium,Umpire A,Umpire B
+804,2021,Bangalore,2021-04-28,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,40,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+805,2021,Mumbai,2021-04-22,Delhi Capitals,Mumbai Indians,Delhi Capitals,bat,normal,0,Delhi Capitals,24,0,,Brabourne Stadium,Umpire A,Umpire B
+806,2021,Kolkata,2021-04-28,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Punjab Kings,0,9,,Eden Gardens,Umpire A,Umpire B
+807,2021,Chennai,2021-04-25,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,bat,normal,0,Mumbai Indians,57,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+808,2021,Navi Mumbai,2021-04-02,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Sunrisers Hyderabad,0,6,,DY Patil Stadium,Umpire A,Umpire B
+809,2021,Chennai,2021-04-10,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,bat,normal,0,Delhi Capitals,65,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+810,2021,Lucknow,2021-04-16,Punjab Kings,Rajasthan Royals,Punjab Kings,field,normal,0,Rajasthan Royals,54,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+811,2021,Lucknow,2021-04-13,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Delhi Capitals,0,8,,Ekana Cricket Stadium,Umpire A,Umpire B
+812,2021,Navi Mumbai,2021-04-28,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,50,0,,DY Patil Stadium,Umpire A,Umpire B
+813,2021,Navi Mumbai,2021-04-09,Sunrisers Hyderabad,Delhi Capitals,Delhi Capitals,field,normal,0,Delhi Capitals,0,2,,DY Patil Stadium,Umpire A,Umpire B
+814,2021,Navi Mumbai,2021-04-11,Sunrisers Hyderabad,Kolkata Knight Riders,Sunrisers Hyderabad,bat,normal,0,Sunrisers Hyderabad,28,0,,DY Patil Stadium,Umpire A,Umpire B
+815,2021,Mumbai,2021-04-04,Mumbai Indians,Rajasthan Royals,Mumbai Indians,bat,normal,0,Rajasthan Royals,0,9,,Wankhede Stadium,Umpire A,Umpire B
+816,2021,Delhi,2021-04-20,Punjab Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,1,,Feroz Shah Kotla,Umpire A,Umpire B
+817,2021,Ahmedabad,2021-04-03,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,bat,normal,0,Chennai Super Kings,20,0,,Narendra Modi Stadium,Umpire A,Umpire B
+818,2021,Navi Mumbai,2021-04-10,Royal Challengers Bangalore,Kolkata Knight Riders,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,37,0,,DY Patil Stadium,Umpire A,Umpire B
+819,2021,Chennai,2021-04-09,Punjab Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Punjab Kings,46,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+820,2021,Chennai,2021-04-02,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Royal Challengers Bangalore,0,6,,MA Chidambaram Stadium,Umpire A,Umpire B
+821,2021,Bangalore,2021-04-20,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,normal,0,Delhi Capitals,0,4,,Chinnaswamy Stadium,Umpire A,Umpire B
+822,2021,Navi Mumbai,2021-04-07,Sunrisers Hyderabad,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Sunrisers Hyderabad,0,7,,DY Patil Stadium,Umpire A,Umpire B
+823,2021,Mumbai,2021-04-19,Chennai Super Kings,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Chennai Super Kings,0,2,,Brabourne Stadium,Umpire A,Umpire B
+824,2021,Chandigarh,2021-04-30,Delhi Capitals,Sunrisers Hyderabad,Delhi Capitals,field,normal,0,Delhi Capitals,0,1,,PCA Stadium Mohali,Umpire A,Umpire B
+825,2021,Hyderabad,2021-04-19,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,55,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+826,2021,Mumbai,2021-04-18,Mumbai Indians,Delhi Capitals,Delhi Capitals,field,normal,0,Mumbai Indians,13,0,,Brabourne Stadium,Umpire A,Umpire B
+827,2021,Hyderabad,2021-04-11,Kolkata Knight Riders,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,50,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+828,2021,Mumbai,2021-04-03,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,normal,0,Delhi Capitals,0,6,,Wankhede Stadium,Umpire A,Umpire B
+829,2021,Bangalore,2021-04-22,Punjab Kings,Sunrisers Hyderabad,Punjab Kings,bat,normal,0,Punjab Kings,54,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+830,2021,Mumbai,2021-04-16,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,50,0,,Brabourne Stadium,Umpire A,Umpire B
+831,2021,Chandigarh,2021-04-24,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,bat,normal,0,Rajasthan Royals,0,1,,PCA Stadium Mohali,Umpire A,Umpire B
+832,2021,Hyderabad,2021-04-01,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,field,normal,0,Punjab Kings,62,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+833,2021,Mumbai,2021-04-26,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Mumbai Indians,0,4,,Wankhede Stadium,Umpire A,Umpire B
+834,2021,Lucknow,2021-04-24,Punjab Kings,Rajasthan Royals,Punjab Kings,bat,normal,0,Punjab Kings,9,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+835,2022,Navi Mumbai,2022-04-08,Royal Challengers Bangalore,Punjab Kings,Royal Challengers Bangalore,field,normal,0,Punjab Kings,10,0,,DY Patil Stadium,Umpire A,Umpire B
+836,2022,Kolkata,2022-04-15,Royal Challengers Bangalore,Mumbai Indians,Royal Challengers Bangalore,field,normal,0,Mumbai Indians,17,0,,Eden Gardens,Umpire A,Umpire B
+837,2022,Ahmedabad,2022-04-03,Gujarat Titans,Royal Challengers Bangalore,Gujarat Titans,bat,normal,0,Royal Challengers Bangalore,0,4,,Narendra Modi Stadium,Umpire A,Umpire B
+838,2022,Jaipur,2022-04-05,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,9,,Sawai Mansingh Stadium,Umpire A,Umpire B
+839,2022,Mumbai,2022-04-05,Rajasthan Royals,Kolkata Knight Riders,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,5,,Wankhede Stadium,Umpire A,Umpire B
+840,2022,Mumbai,2022-04-02,Sunrisers Hyderabad,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,79,0,,Brabourne Stadium,Umpire A,Umpire B
+841,2022,Navi Mumbai,2022-04-03,Royal Challengers Bangalore,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Royal Challengers Bangalore,0,8,,DY Patil Stadium,Umpire A,Umpire B
+842,2022,Kolkata,2022-04-23,Mumbai Indians,Gujarat Titans,Mumbai Indians,field,normal,0,Mumbai Indians,0,8,,Eden Gardens,Umpire A,Umpire B
+843,2022,Kolkata,2022-04-20,Royal Challengers Bangalore,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,3,,Eden Gardens,Umpire A,Umpire B
+844,2022,Mumbai,2022-04-12,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Royal Challengers Bangalore,43,0,,Brabourne Stadium,Umpire A,Umpire B
+845,2022,Lucknow,2022-04-04,Sunrisers Hyderabad,Mumbai Indians,Sunrisers Hyderabad,bat,normal,0,Mumbai Indians,0,9,,Ekana Cricket Stadium,Umpire A,Umpire B
+846,2022,Lucknow,2022-04-09,Gujarat Titans,Rajasthan Royals,Gujarat Titans,field,normal,0,Rajasthan Royals,31,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+847,2022,Chennai,2022-04-22,Mumbai Indians,Kolkata Knight Riders,Mumbai Indians,field,normal,0,Kolkata Knight Riders,25,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+848,2022,Navi Mumbai,2022-04-11,Mumbai Indians,Gujarat Titans,Gujarat Titans,field,normal,0,Gujarat Titans,0,5,,DY Patil Stadium,Umpire A,Umpire B
+849,2022,Mumbai,2022-04-06,Gujarat Titans,Punjab Kings,Gujarat Titans,bat,normal,0,Gujarat Titans,27,0,,Wankhede Stadium,Umpire A,Umpire B
+850,2022,Lucknow,2022-04-19,Mumbai Indians,Punjab Kings,Mumbai Indians,bat,normal,0,Mumbai Indians,61,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+851,2022,Hyderabad,2022-04-11,Gujarat Titans,Rajasthan Royals,Gujarat Titans,field,normal,0,Gujarat Titans,0,2,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+852,2022,Delhi,2022-04-03,Kolkata Knight Riders,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Kolkata Knight Riders,0,4,,Feroz Shah Kotla,Umpire A,Umpire B
+853,2022,Mumbai,2022-04-06,Punjab Kings,Gujarat Titans,Gujarat Titans,bat,normal,0,Punjab Kings,0,8,,Wankhede Stadium,Umpire A,Umpire B
+854,2022,Kolkata,2022-04-07,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,39,0,,Eden Gardens,Umpire A,Umpire B
+855,2022,Mumbai,2022-04-15,Rajasthan Royals,Royal Challengers Bangalore,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,8,,Wankhede Stadium,Umpire A,Umpire B
+856,2022,Jaipur,2022-04-19,Sunrisers Hyderabad,Royal Challengers Bangalore,Sunrisers Hyderabad,field,normal,0,Royal Challengers Bangalore,26,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+857,2022,Chennai,2022-04-19,Lucknow Super Giants,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Lucknow Super Giants,32,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+858,2022,Bangalore,2022-04-08,Punjab Kings,Gujarat Titans,Punjab Kings,field,normal,0,Gujarat Titans,36,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+859,2022,Ahmedabad,2022-04-14,Rajasthan Royals,Sunrisers Hyderabad,Rajasthan Royals,bat,normal,0,Rajasthan Royals,5,0,,Narendra Modi Stadium,Umpire A,Umpire B
+860,2022,Chandigarh,2022-04-26,Mumbai Indians,Gujarat Titans,Mumbai Indians,field,normal,0,Gujarat Titans,66,0,,PCA Stadium Mohali,Umpire A,Umpire B
+861,2022,Chandigarh,2022-04-23,Chennai Super Kings,Punjab Kings,Chennai Super Kings,bat,normal,0,Chennai Super Kings,6,0,,PCA Stadium Mohali,Umpire A,Umpire B
+862,2022,Kolkata,2022-04-01,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,2,,Eden Gardens,Umpire A,Umpire B
+863,2022,Kolkata,2022-04-25,Punjab Kings,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,64,0,,Eden Gardens,Umpire A,Umpire B
+864,2022,Kolkata,2022-04-28,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Royal Challengers Bangalore,5,0,,Eden Gardens,Umpire A,Umpire B
+865,2022,Mumbai,2022-04-23,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Chennai Super Kings,0,5,,Brabourne Stadium,Umpire A,Umpire B
+866,2022,Ahmedabad,2022-04-24,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,bat,normal,0,Gujarat Titans,47,0,,Narendra Modi Stadium,Umpire A,Umpire B
+867,2022,Navi Mumbai,2022-04-15,Mumbai Indians,Lucknow Super Giants,Lucknow Super Giants,bat,normal,0,Mumbai Indians,0,6,,DY Patil Stadium,Umpire A,Umpire B
+868,2022,Jaipur,2022-04-18,Gujarat Titans,Mumbai Indians,Mumbai Indians,bat,normal,0,Mumbai Indians,13,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+869,2022,Jaipur,2022-04-28,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,79,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+870,2022,Jaipur,2022-04-09,Kolkata Knight Riders,Gujarat Titans,Gujarat Titans,field,normal,0,Kolkata Knight Riders,59,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+871,2022,Jaipur,2022-04-27,Mumbai Indians,Chennai Super Kings,Chennai Super Kings,field,normal,0,Mumbai Indians,72,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+872,2022,Mumbai,2022-04-07,Chennai Super Kings,Punjab Kings,Punjab Kings,field,normal,0,Chennai Super Kings,13,0,,Brabourne Stadium,Umpire A,Umpire B
+873,2022,Chennai,2022-04-04,Punjab Kings,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Punjab Kings,0,2,,MA Chidambaram Stadium,Umpire A,Umpire B
+874,2022,Chennai,2022-04-17,Royal Challengers Bangalore,Delhi Capitals,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,4,,MA Chidambaram Stadium,Umpire A,Umpire B
+875,2022,Hyderabad,2022-04-24,Mumbai Indians,Delhi Capitals,Mumbai Indians,field,normal,0,Mumbai Indians,0,8,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+876,2022,Delhi,2022-04-27,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,normal,0,Mumbai Indians,34,0,,Feroz Shah Kotla,Umpire A,Umpire B
+877,2022,Hyderabad,2022-04-27,Lucknow Super Giants,Rajasthan Royals,Rajasthan Royals,field,normal,0,Lucknow Super Giants,72,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+878,2022,Chandigarh,2022-04-06,Lucknow Super Giants,Punjab Kings,Punjab Kings,bat,normal,0,Punjab Kings,44,0,,PCA Stadium Mohali,Umpire A,Umpire B
+879,2022,Chandigarh,2022-04-05,Delhi Capitals,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Delhi Capitals,11,0,,PCA Stadium Mohali,Umpire A,Umpire B
+880,2022,Chandigarh,2022-04-06,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,41,0,,PCA Stadium Mohali,Umpire A,Umpire B
+881,2022,Kolkata,2022-04-19,Royal Challengers Bangalore,Gujarat Titans,Royal Challengers Bangalore,bat,normal,0,Gujarat Titans,0,6,,Eden Gardens,Umpire A,Umpire B
+882,2022,Bangalore,2022-04-22,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,bat,normal,0,Royal Challengers Bangalore,0,1,,Chinnaswamy Stadium,Umpire A,Umpire B
+883,2022,Kolkata,2022-04-18,Rajasthan Royals,Gujarat Titans,Gujarat Titans,field,normal,0,Gujarat Titans,0,3,,Eden Gardens,Umpire A,Umpire B
+884,2022,Mumbai,2022-04-30,Delhi Capitals,Chennai Super Kings,Chennai Super Kings,field,normal,0,Delhi Capitals,63,0,,Wankhede Stadium,Umpire A,Umpire B
+885,2022,Mumbai,2022-04-25,Rajasthan Royals,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,5,,Wankhede Stadium,Umpire A,Umpire B
+886,2022,Ahmedabad,2022-04-29,Gujarat Titans,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Gujarat Titans,66,0,,Narendra Modi Stadium,Umpire A,Umpire B
+887,2022,Navi Mumbai,2022-04-15,Mumbai Indians,Royal Challengers Bangalore,Mumbai Indians,field,normal,0,Mumbai Indians,0,4,,DY Patil Stadium,Umpire A,Umpire B
+888,2022,Jaipur,2022-04-26,Rajasthan Royals,Chennai Super Kings,Rajasthan Royals,bat,normal,0,Rajasthan Royals,33,0,,Sawai Mansingh Stadium,Umpire A,Umpire B
+889,2022,Mumbai,2022-04-17,Delhi Capitals,Kolkata Knight Riders,Delhi Capitals,field,normal,0,Kolkata Knight Riders,16,0,,Wankhede Stadium,Umpire A,Umpire B
+890,2022,Chandigarh,2022-04-13,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,51,0,,PCA Stadium Mohali,Umpire A,Umpire B
+891,2022,Jaipur,2022-04-12,Royal Challengers Bangalore,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Sunrisers Hyderabad,0,6,,Sawai Mansingh Stadium,Umpire A,Umpire B
+892,2022,Lucknow,2022-04-24,Delhi Capitals,Punjab Kings,Delhi Capitals,bat,normal,0,Delhi Capitals,61,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+893,2022,Bangalore,2022-04-05,Sunrisers Hyderabad,Punjab Kings,Sunrisers Hyderabad,field,normal,0,Punjab Kings,58,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+894,2022,Kolkata,2022-04-11,Gujarat Titans,Chennai Super Kings,Gujarat Titans,field,normal,0,Gujarat Titans,0,9,,Eden Gardens,Umpire A,Umpire B
+895,2023,Chennai,2023-04-14,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,field,normal,0,Sunrisers Hyderabad,39,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+896,2023,Chandigarh,2023-04-10,Royal Challengers Bangalore,Lucknow Super Giants,Royal Challengers Bangalore,bat,normal,0,Lucknow Super Giants,0,7,,PCA Stadium Mohali,Umpire A,Umpire B
+897,2023,Mumbai,2023-04-08,Lucknow Super Giants,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,8,,Wankhede Stadium,Umpire A,Umpire B
+898,2023,Kolkata,2023-04-04,Mumbai Indians,Gujarat Titans,Gujarat Titans,field,normal,0,Mumbai Indians,65,0,,Eden Gardens,Umpire A,Umpire B
+899,2023,Kolkata,2023-04-16,Delhi Capitals,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Delhi Capitals,0,5,,Eden Gardens,Umpire A,Umpire B
+900,2023,Ahmedabad,2023-04-23,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,field,normal,0,Chennai Super Kings,65,0,,Narendra Modi Stadium,Umpire A,Umpire B
+901,2023,Lucknow,2023-04-05,Chennai Super Kings,Rajasthan Royals,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,1,,Ekana Cricket Stadium,Umpire A,Umpire B
+902,2023,Mumbai,2023-04-12,Rajasthan Royals,Punjab Kings,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,5,,Brabourne Stadium,Umpire A,Umpire B
+903,2023,Mumbai,2023-04-17,Sunrisers Hyderabad,Rajasthan Royals,Rajasthan Royals,field,normal,0,Rajasthan Royals,0,2,,Wankhede Stadium,Umpire A,Umpire B
+904,2023,Chennai,2023-04-09,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,field,normal,0,Royal Challengers Bangalore,43,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+905,2023,Lucknow,2023-04-10,Rajasthan Royals,Chennai Super Kings,Chennai Super Kings,bat,normal,0,Rajasthan Royals,0,9,,Ekana Cricket Stadium,Umpire A,Umpire B
+906,2023,Hyderabad,2023-04-17,Rajasthan Royals,Punjab Kings,Punjab Kings,bat,normal,0,Rajasthan Royals,0,3,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+907,2023,Lucknow,2023-04-04,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,field,normal,0,Gujarat Titans,14,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+908,2023,Chandigarh,2023-04-27,Royal Challengers Bangalore,Mumbai Indians,Mumbai Indians,field,normal,0,Royal Challengers Bangalore,22,0,,PCA Stadium Mohali,Umpire A,Umpire B
+909,2023,Jaipur,2023-04-08,Punjab Kings,Lucknow Super Giants,Punjab Kings,field,normal,0,Punjab Kings,0,2,,Sawai Mansingh Stadium,Umpire A,Umpire B
+910,2023,Mumbai,2023-04-03,Royal Challengers Bangalore,Gujarat Titans,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,3,,Brabourne Stadium,Umpire A,Umpire B
+911,2023,Chennai,2023-04-07,Sunrisers Hyderabad,Chennai Super Kings,Sunrisers Hyderabad,field,normal,0,Chennai Super Kings,10,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+912,2023,Navi Mumbai,2023-04-02,Chennai Super Kings,Mumbai Indians,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,5,,DY Patil Stadium,Umpire A,Umpire B
+913,2023,Navi Mumbai,2023-04-19,Chennai Super Kings,Delhi Capitals,Chennai Super Kings,bat,normal,0,Chennai Super Kings,31,0,,DY Patil Stadium,Umpire A,Umpire B
+914,2023,Navi Mumbai,2023-04-19,Kolkata Knight Riders,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Kolkata Knight Riders,0,5,,DY Patil Stadium,Umpire A,Umpire B
+915,2023,Kolkata,2023-04-17,Rajasthan Royals,Gujarat Titans,Rajasthan Royals,bat,normal,0,Gujarat Titans,0,1,,Eden Gardens,Umpire A,Umpire B
+916,2023,Bangalore,2023-04-30,Kolkata Knight Riders,Gujarat Titans,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,17,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+917,2023,Mumbai,2023-04-15,Kolkata Knight Riders,Lucknow Super Giants,Lucknow Super Giants,field,normal,0,Kolkata Knight Riders,28,0,,Brabourne Stadium,Umpire A,Umpire B
+918,2023,Jaipur,2023-04-14,Chennai Super Kings,Royal Challengers Bangalore,Royal Challengers Bangalore,field,normal,0,Royal Challengers Bangalore,0,4,,Sawai Mansingh Stadium,Umpire A,Umpire B
+919,2023,Chennai,2023-04-25,Chennai Super Kings,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,68,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+920,2023,Lucknow,2023-04-13,Rajasthan Royals,Delhi Capitals,Rajasthan Royals,bat,normal,0,Delhi Capitals,0,2,,Ekana Cricket Stadium,Umpire A,Umpire B
+921,2023,Ahmedabad,2023-04-10,Delhi Capitals,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,7,,Narendra Modi Stadium,Umpire A,Umpire B
+922,2023,Chennai,2023-04-22,Sunrisers Hyderabad,Kolkata Knight Riders,Kolkata Knight Riders,field,normal,0,Kolkata Knight Riders,0,8,,MA Chidambaram Stadium,Umpire A,Umpire B
+923,2023,Chandigarh,2023-04-23,Chennai Super Kings,Sunrisers Hyderabad,Chennai Super Kings,bat,normal,0,Sunrisers Hyderabad,0,7,,PCA Stadium Mohali,Umpire A,Umpire B
+924,2023,Mumbai,2023-04-11,Gujarat Titans,Chennai Super Kings,Gujarat Titans,bat,normal,0,Chennai Super Kings,0,4,,Brabourne Stadium,Umpire A,Umpire B
+925,2023,Chennai,2023-04-25,Kolkata Knight Riders,Sunrisers Hyderabad,Kolkata Knight Riders,field,normal,0,Sunrisers Hyderabad,40,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+926,2023,Navi Mumbai,2023-04-16,Gujarat Titans,Delhi Capitals,Delhi Capitals,field,normal,0,Gujarat Titans,56,0,,DY Patil Stadium,Umpire A,Umpire B
+927,2023,Kolkata,2023-04-16,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,bat,normal,0,Lucknow Super Giants,0,8,,Eden Gardens,Umpire A,Umpire B
+928,2023,Mumbai,2023-04-22,Kolkata Knight Riders,Royal Challengers Bangalore,Kolkata Knight Riders,bat,normal,0,Kolkata Knight Riders,68,0,,Wankhede Stadium,Umpire A,Umpire B
+929,2023,Hyderabad,2023-04-25,Mumbai Indians,Royal Challengers Bangalore,Royal Challengers Bangalore,bat,normal,0,Mumbai Indians,0,2,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+930,2023,Chandigarh,2023-04-16,Chennai Super Kings,Lucknow Super Giants,Lucknow Super Giants,bat,normal,0,Chennai Super Kings,0,8,,PCA Stadium Mohali,Umpire A,Umpire B
+931,2023,Lucknow,2023-04-14,Lucknow Super Giants,Delhi Capitals,Delhi Capitals,bat,normal,0,Delhi Capitals,9,0,,Ekana Cricket Stadium,Umpire A,Umpire B
+932,2023,Chandigarh,2023-04-02,Chennai Super Kings,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Chennai Super Kings,9,0,,PCA Stadium Mohali,Umpire A,Umpire B
+933,2023,Navi Mumbai,2023-04-10,Royal Challengers Bangalore,Lucknow Super Giants,Lucknow Super Giants,bat,normal,0,Lucknow Super Giants,22,0,,DY Patil Stadium,Umpire A,Umpire B
+934,2023,Chennai,2023-04-17,Sunrisers Hyderabad,Punjab Kings,Punjab Kings,field,normal,0,Sunrisers Hyderabad,25,0,,MA Chidambaram Stadium,Umpire A,Umpire B
+935,2023,Bangalore,2023-04-25,Mumbai Indians,Sunrisers Hyderabad,Sunrisers Hyderabad,field,normal,0,Mumbai Indians,50,0,,Chinnaswamy Stadium,Umpire A,Umpire B
+936,2023,Mumbai,2023-04-12,Delhi Capitals,Rajasthan Royals,Delhi Capitals,bat,normal,0,Rajasthan Royals,0,6,,Wankhede Stadium,Umpire A,Umpire B
+937,2023,Navi Mumbai,2023-04-12,Gujarat Titans,Mumbai Indians,Mumbai Indians,field,normal,0,Mumbai Indians,0,6,,DY Patil Stadium,Umpire A,Umpire B
+938,2023,Mumbai,2023-04-19,Sunrisers Hyderabad,Rajasthan Royals,Sunrisers Hyderabad,bat,normal,0,Rajasthan Royals,0,5,,Wankhede Stadium,Umpire A,Umpire B
+939,2023,Bangalore,2023-04-11,Chennai Super Kings,Gujarat Titans,Chennai Super Kings,field,normal,0,Chennai Super Kings,0,9,,Chinnaswamy Stadium,Umpire A,Umpire B
+940,2023,Navi Mumbai,2023-04-19,Mumbai Indians,Punjab Kings,Punjab Kings,field,normal,0,Punjab Kings,0,8,,DY Patil Stadium,Umpire A,Umpire B
+941,2023,Hyderabad,2023-04-04,Mumbai Indians,Rajasthan Royals,Rajasthan Royals,field,normal,0,Mumbai Indians,67,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+942,2023,Chandigarh,2023-04-14,Kolkata Knight Riders,Rajasthan Royals,Rajasthan Royals,bat,normal,0,Rajasthan Royals,51,0,,PCA Stadium Mohali,Umpire A,Umpire B
+943,2023,Navi Mumbai,2023-04-10,Kolkata Knight Riders,Punjab Kings,Kolkata Knight Riders,bat,normal,0,Punjab Kings,0,1,,DY Patil Stadium,Umpire A,Umpire B
+944,2023,Delhi,2023-04-03,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,bat,normal,0,Gujarat Titans,39,0,,Feroz Shah Kotla,Umpire A,Umpire B
+945,2023,Chandigarh,2023-04-21,Gujarat Titans,Lucknow Super Giants,Lucknow Super Giants,bat,normal,0,Gujarat Titans,0,2,,PCA Stadium Mohali,Umpire A,Umpire B
+946,2023,Bangalore,2023-04-09,Delhi Capitals,Lucknow Super Giants,Lucknow Super Giants,field,normal,0,Lucknow Super Giants,0,7,,Chinnaswamy Stadium,Umpire A,Umpire B
+947,2023,Chandigarh,2023-04-28,Gujarat Titans,Lucknow Super Giants,Gujarat Titans,bat,normal,0,Gujarat Titans,71,0,,PCA Stadium Mohali,Umpire A,Umpire B
+948,2023,Delhi,2023-04-26,Royal Challengers Bangalore,Punjab Kings,Punjab Kings,field,normal,0,Royal Challengers Bangalore,73,0,,Feroz Shah Kotla,Umpire A,Umpire B
+949,2023,Ahmedabad,2023-04-08,Gujarat Titans,Sunrisers Hyderabad,Gujarat Titans,bat,normal,0,Sunrisers Hyderabad,0,3,,Narendra Modi Stadium,Umpire A,Umpire B
+950,2023,Hyderabad,2023-04-21,Royal Challengers Bangalore,Delhi Capitals,Delhi Capitals,field,normal,0,Royal Challengers Bangalore,13,0,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+951,2023,Bangalore,2023-04-13,Kolkata Knight Riders,Sunrisers Hyderabad,Sunrisers Hyderabad,bat,normal,0,Kolkata Knight Riders,0,4,,Chinnaswamy Stadium,Umpire A,Umpire B
+952,2023,Kolkata,2023-04-15,Kolkata Knight Riders,Chennai Super Kings,Kolkata Knight Riders,bat,normal,0,Chennai Super Kings,0,5,,Eden Gardens,Umpire A,Umpire B
+953,2023,Hyderabad,2023-04-05,Punjab Kings,Lucknow Super Giants,Lucknow Super Giants,bat,normal,0,Punjab Kings,0,5,,Rajiv Gandhi Intl Stadium,Umpire A,Umpire B
+954,2023,Bangalore,2023-04-26,Mumbai Indians,Delhi Capitals,Mumbai Indians,bat,normal,0,Mumbai Indians,67,0,,Chinnaswamy Stadium,Umpire A,Umpire B
